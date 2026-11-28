@@ -1,0 +1,20 @@
+Column,Meaning,Example / Range
+Doctor_ID,Unique synthetic PCP identifier,PCP-0001
+Doctor_Name,Fictional doctor name,Dr. John Grant
+Organization,Synthetic organization assignment,TriHealth / Mercy Health / Kettering Health
+Office,Synthetic office location,Good Samaritan Medical Office
+Area,Metro area,Cincinnati / Dayton
+Specialty,Primary-care specialty,Family Medicine / Internal Medicine / General Practice
+Gender,Synthetic demographic attribute,Male / Female
+Years_Experience,Fictional years practicing,4–32
+Board_Certified,Synthetic board-certification flag,Yes / No
+Accepting_New_Patients,Synthetic availability flag,Yes / No
+Languages,Synthetic languages spoken,"English; Spanish, etc."
+*_Score,"Synthetic 1–5 preference/quality score; 1=poor, 5=great",1–5
+Has_Documented_Misconduct,Entirely fictional risk flag for testing; NOT a real allegation,Yes / No
+Misconduct_Severity,Synthetic severity category for testing only,None / Minor / Moderate
+Recommendation_Base_Score,Average of the 12 synthetic score fields,1.00–5.00
+Doctor_Age,Synthetic age of the fictional doctor,30–67
+Data_Status,"All 600 records are synthetic and fictional; not real clinicians, ratings, offices, or allegations.",For software testing/demo use only
+Overall_Quality_Score,Synthetic rounded average of the 12 *_Score fields.,Integer 1–5
+Recommendation_Base_Score,"Synthetic arithmetic mean of the 12 *_Score fields, rounded to 2 decimals.",1.00–5.00

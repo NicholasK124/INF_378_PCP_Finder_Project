@@ -1,0 +1,601 @@
+Doctor_ID,Doctor_Name,Organization,Office,Area,Specialty,Gender,Doctor_Age,Years_Experience,Board_Certified,Accepting_New_Patients,Languages,Patient_Rapport_Score,Communication_Score,Clinical_Quality_Score,Patient_Satisfaction_Score,Preventive_Care_Score,Care_Coordination_Score,Appointment_Availability_Score,Wait_Time_Score,Telehealth_Score,Office_Environment_Score,Accessibility_Score,Insurance_Flexibility_Score,Has_Documented_Misconduct,Misconduct_Severity,Overall_Quality_Score,Recommendation_Base_Score
+PCP-0001,Dr. John Grant,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Male,39,12,Yes,Yes,English,3,3,5,4,4,4,3,3,4,5,3,4,Yes,Moderate,5,3.75
+PCP-0002,Dr. Ashley Cooper,TriHealth,Good Samaritan Medical Office,Cincinnati,Family Medicine,Male,40,14,Yes,Yes,English; French,3,5,4,4,4,4,4,3,4,4,4,4,No,,5,3.92
+PCP-0003,Dr. Michael Davis,TriHealth,Bethesda North Medical Office,Cincinnati,Family Medicine,Male,41,11,Yes,Yes,English,3,4,4,4,3,5,3,2,4,4,3,4,No,,5,3.58
+PCP-0004,Dr. Megan Turner,TriHealth,Bethesda North Medical Office,Cincinnati,Family Medicine,Male,59,30,Yes,Yes,English; French,4,4,4,5,3,4,3,2,4,4,3,4,Yes,Moderate,5,3.67
+PCP-0005,Dr. Olivia Ward,TriHealth,Western Hills Primary Care,Cincinnati,Family Medicine,Female,45,16,Yes,Yes,English; Arabic,4,4,5,5,4,3,4,4,4,4,5,4,No,,5,4.17
+PCP-0006,Dr. Nicole Hamilton,TriHealth,Western Hills Primary Care,Cincinnati,Family Medicine,Female,42,14,Yes,No,English; Spanish,5,2,5,4,4,3,3,4,3,4,5,4,No,,4,3.83
+PCP-0007,Dr. Lauren Turner,TriHealth,Mason Primary Care Center,Cincinnati,Family Medicine,Male,46,19,Yes,Yes,English; French,4,4,4,4,4,3,4,3,4,4,4,4,Yes,Moderate,4,3.83
+PCP-0008,Dr. Ashley Collins,TriHealth,Mason Primary Care Center,Cincinnati,Family Medicine,Male,50,16,No,No,English,4,4,4,5,4,4,3,3,3,4,4,3,No,,5,3.75
+PCP-0009,Dr. Jessica Morgan,TriHealth,Anderson Primary Care,Cincinnati,General Practice,Male,54,27,No,Yes,English; Arabic,4,4,5,4,3,4,3,2,4,4,3,4,No,,4,3.67
+PCP-0010,Dr. Daniel Parker,TriHealth,Anderson Primary Care,Cincinnati,Internal Medicine,Female,53,18,Yes,No,English,5,5,5,5,2,5,3,4,4,4,4,4,No,,4,4.17
+PCP-0011,Dr. Thomas Cooper,TriHealth,Liberty Township Primary Care,Cincinnati,General Practice,Female,58,26,No,Yes,English; Spanish,4,5,3,4,4,4,3,3,4,3,4,4,No,,4,3.75
+PCP-0012,Dr. Olivia Ward,TriHealth,Liberty Township Primary Care,Cincinnati,General Practice,Male,37,11,Yes,Yes,English; Arabic,4,4,3,4,4,4,3,3,4,3,3,5,No,,3,3.67
+PCP-0013,Dr. David Phillips,TriHealth,Springdale Family Medicine,Cincinnati,General Practice,Male,36,10,Yes,Yes,English; French,5,3,4,4,4,3,2,2,3,4,4,3,No,,4,3.42
+PCP-0014,Dr. Stephanie Phillips,TriHealth,Springdale Family Medicine,Cincinnati,Family Medicine,Male,35,8,Yes,Yes,English; French,4,4,5,4,5,5,3,4,4,4,4,4,No,,3,4.17
+PCP-0015,Dr. Jessica Carter,TriHealth,Montgomery Primary Care,Cincinnati,Family Medicine,Female,36,7,Yes,Yes,English; French,4,4,4,4,5,3,4,2,4,4,5,4,No,,4,3.92
+PCP-0016,Dr. Samantha Foster,TriHealth,Montgomery Primary Care,Cincinnati,Internal Medicine,Male,58,29,No,Yes,English; Spanish,3,4,4,5,3,5,3,3,5,5,5,4,No,,4,4.08
+PCP-0017,Dr. Matthew Carter,TriHealth,Dayton Primary Care Center,Dayton,Internal Medicine,Male,59,25,No,Yes,English; French,5,3,4,5,2,5,2,3,5,5,4,5,No,,3,4.0
+PCP-0018,Dr. Emily Price,TriHealth,Dayton Primary Care Center,Dayton,Family Medicine,Female,55,20,No,Yes,English; French,4,5,4,3,4,3,2,3,3,2,4,5,No,,4,3.5
+PCP-0019,Dr. Rachel Collins,TriHealth,Centerville Family Medicine,Dayton,Internal Medicine,Female,51,25,Yes,No,English; French,4,4,4,3,4,3,3,3,4,3,4,5,Yes,Moderate,3,3.67
+PCP-0020,Dr. Rachel Richardson,TriHealth,Centerville Family Medicine,Dayton,Internal Medicine,Male,63,29,Yes,Yes,English; French,4,5,5,4,4,4,3,5,4,3,3,2,Yes,Minor,4,3.83
+PCP-0021,Dr. Sarah Brooks,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Family Medicine,Female,37,8,Yes,No,English; Spanish,5,5,4,4,4,5,2,4,3,2,2,3,No,,4,3.58
+PCP-0022,Dr. Olivia Foster,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Internal Medicine,Female,61,27,No,Yes,English; Spanish,3,4,4,4,3,4,4,3,3,3,5,4,No,,4,3.67
+PCP-0023,Dr. David Cooper,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Male,49,17,No,No,English,4,5,5,4,3,3,3,3,4,4,4,3,No,,4,3.75
+PCP-0024,Dr. Elizabeth Brooks,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Male,41,12,No,Yes,English; Arabic,3,3,5,4,4,3,3,3,3,3,4,5,No,,4,3.58
+PCP-0025,Dr. Michael Parker,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Family Medicine,Male,49,16,Yes,No,English; French,3,5,4,5,3,4,2,4,5,4,4,4,No,,4,3.92
+PCP-0026,Dr. Lauren Morgan,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,46,11,No,Yes,English; Spanish,4,4,4,3,5,5,3,3,3,3,4,5,No,,4,3.83
+PCP-0027,Dr. David Ward,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Male,56,26,Yes,Yes,English,4,3,5,4,4,4,3,3,3,4,3,4,No,,3,3.67
+PCP-0028,Dr. Lauren Wright,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Female,47,21,No,No,English; French,4,4,5,4,4,3,4,2,3,3,4,3,No,,5,3.58
+PCP-0029,Dr. Andrew Cole,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Female,51,23,Yes,Yes,English,4,5,4,4,3,4,3,3,3,4,4,5,No,,3,3.83
+PCP-0030,Dr. Jonathan Morris,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Female,50,18,Yes,Yes,English; Spanish,4,4,4,5,4,4,3,3,4,4,2,3,No,,4,3.67
+PCP-0031,Dr. Matthew Sullivan,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Female,40,9,Yes,Yes,English; French,4,4,4,5,3,3,3,3,3,5,3,5,No,,3,3.75
+PCP-0032,Dr. Elizabeth Mitchell,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Female,52,22,Yes,Yes,English; French,4,4,4,3,4,3,3,3,3,4,3,3,Yes,Moderate,4,3.42
+PCP-0033,Dr. Nicole Hayes,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,52,24,Yes,Yes,English; Spanish,4,5,4,5,4,3,4,3,3,5,4,4,No,,3,4.0
+PCP-0034,Dr. Emily Reynolds,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,50,21,Yes,Yes,English; Spanish,3,4,4,4,5,3,3,4,4,3,2,3,No,,4,3.5
+PCP-0035,Dr. Stephanie Turner,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Female,54,23,Yes,Yes,English; Spanish,5,4,3,3,5,4,3,3,4,3,3,3,No,,3,3.58
+PCP-0036,Dr. Elizabeth Sullivan,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,44,17,Yes,Yes,English; Spanish,4,4,5,4,5,4,3,3,4,3,5,3,No,,4,3.92
+PCP-0037,Dr. Emily Bennett,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,General Practice,Female,37,10,Yes,No,English; Arabic,4,4,3,4,3,4,5,5,3,3,4,4,Yes,Moderate,4,3.83
+PCP-0038,Dr. Jennifer Reynolds,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Internal Medicine,Male,56,24,No,Yes,English; French,5,3,4,3,4,4,4,2,3,4,4,4,No,,3,3.67
+PCP-0039,Dr. Grace Carter,Mercy Health,Mercy Health - North Dayton Office,Dayton,Family Medicine,Female,40,13,No,Yes,English; Arabic,3,4,3,4,3,4,4,4,3,4,4,4,No,,4,3.67
+PCP-0040,Dr. Elizabeth Bennett,Mercy Health,Mercy Health - North Dayton Office,Dayton,General Practice,Male,39,8,Yes,Yes,English; Arabic,3,5,5,4,4,5,2,4,4,4,5,4,No,,4,4.08
+PCP-0041,Dr. William Hamilton,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Female,57,26,Yes,Yes,English; Spanish,3,3,5,4,4,4,3,2,3,4,4,4,No,,4,3.58
+PCP-0042,Dr. Amanda Davis,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Female,64,29,Yes,Yes,English,4,4,4,4,3,3,3,3,3,3,2,3,Yes,Minor,4,3.25
+PCP-0043,Dr. Amanda Collins,Kettering Health,Kettering Health Centerville Office,Dayton,Internal Medicine,Female,54,24,Yes,No,English; French,4,5,4,4,3,3,4,3,4,4,4,5,No,,4,3.92
+PCP-0044,Dr. Nicole Wright,Kettering Health,Kettering Health Centerville Office,Dayton,General Practice,Female,37,11,Yes,Yes,English; Spanish,3,3,3,4,3,4,3,4,3,4,4,3,No,,3,3.42
+PCP-0045,Dr. Stephanie Cooper,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Female,42,9,Yes,Yes,English; French,4,4,4,3,4,3,3,4,4,4,5,4,No,,4,3.83
+PCP-0046,Dr. John Parker,Kettering Health,Kettering Health Beavercreek Office,Dayton,Family Medicine,Female,55,21,No,Yes,English; French,3,3,3,4,4,4,4,4,3,4,3,5,No,,4,3.67
+PCP-0047,Dr. James Bennett,Kettering Health,Kettering Health Huber Heights Office,Dayton,Family Medicine,Male,32,5,No,Yes,English,4,5,4,4,5,3,3,3,3,2,3,3,Yes,Moderate,4,3.5
+PCP-0048,Dr. Christopher Bailey,Kettering Health,Kettering Health Huber Heights Office,Dayton,Internal Medicine,Female,50,18,Yes,Yes,English; French,4,2,4,4,4,4,4,4,3,3,3,4,No,,4,3.58
+PCP-0049,Dr. Hannah Ward,Kettering Health,Kettering Health Springboro Office,Dayton,Family Medicine,Male,37,10,Yes,Yes,English; Spanish,4,4,4,4,4,4,4,4,4,5,4,4,No,,5,4.08
+PCP-0050,Dr. Stephanie Cooper,Kettering Health,Kettering Health Springboro Office,Dayton,Family Medicine,Male,54,20,Yes,No,English; Arabic,4,4,3,5,4,4,3,4,2,3,4,4,No,,4,3.67
+PCP-0051,Dr. Megan Reynolds,Kettering Health,Kettering Health Miamisburg Office,Dayton,Internal Medicine,Female,49,19,Yes,Yes,English; French,4,4,4,5,3,4,4,3,3,4,5,4,Yes,Moderate,4,3.92
+PCP-0052,Dr. Emily Turner,Kettering Health,Kettering Health Miamisburg Office,Dayton,Internal Medicine,Male,65,30,No,No,English,5,4,5,4,5,4,3,4,4,3,4,4,No,,4,4.08
+PCP-0053,Dr. Megan Reynolds,Kettering Health,Kettering Health Franklin Office,Dayton,Family Medicine,Female,48,17,No,Yes,English; French,4,4,4,4,4,3,4,4,3,5,3,3,Yes,Moderate,4,3.75
+PCP-0054,Dr. Lauren Patterson,Kettering Health,Kettering Health Franklin Office,Dayton,Family Medicine,Male,60,25,Yes,Yes,English; French,3,4,4,4,4,4,3,3,4,4,4,4,No,,4,3.75
+PCP-0055,Dr. Jonathan Collins,Kettering Health,Kettering Health West Carrollton Office,Dayton,Family Medicine,Male,56,27,Yes,Yes,English; Spanish,4,5,4,4,4,3,3,3,4,3,3,4,Yes,Moderate,4,3.67
+PCP-0056,Dr. Lauren Bennett,Kettering Health,Kettering Health West Carrollton Office,Dayton,Internal Medicine,Female,31,4,Yes,Yes,English; Spanish,4,4,4,5,4,3,4,3,3,3,3,3,No,,5,3.58
+PCP-0057,Dr. David Hunter,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Female,40,14,No,No,English; Arabic,4,5,4,4,5,4,3,3,3,4,3,4,No,,4,3.83
+PCP-0058,Dr. Nicole Foster,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Female,35,6,Yes,Yes,English; French,5,3,5,4,4,4,4,3,4,4,3,5,No,,4,4.0
+PCP-0059,Dr. Megan Patterson,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,General Practice,Female,62,32,Yes,Yes,English; Spanish,3,4,3,3,3,3,4,4,4,4,3,5,No,,3,3.58
+PCP-0060,Dr. Jennifer Patterson,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,General Practice,Male,56,29,Yes,Yes,English; Arabic,4,2,4,3,4,5,2,4,4,5,4,5,Yes,Moderate,4,3.83
+PCP-0061,Dr. Isabella Ross,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Female,45,8,Yes,Yes,English,3,5,4,4,2,2,2,5,4,4,1,5,No,,3,3.42
+PCP-0062,Dr. Amelia Price,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Internal Medicine,Female,64,27,Yes,Yes,English,5,3,3,3,3,4,3,3,4,2,3,3,No,,3,3.25
+PCP-0063,Dr. Lucas Brooks,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,35,7,Yes,No,English; Mandarin,3,4,3,4,4,1,4,2,2,5,5,4,No,,3,3.42
+PCP-0064,Dr. Alex Long,Mercy Health,Mercy Health - Springboro Office,Dayton,Internal Medicine,Female,53,19,Yes,Yes,English; Urdu,3,2,4,3,2,4,1,5,3,4,3,4,No,,3,3.17
+PCP-0065,Dr. Madison Butler,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,40,6,Yes,Yes,English,4,3,5,4,5,5,4,5,2,3,1,3,No,,4,3.67
+PCP-0066,Dr. Amelia Reynolds,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Family Medicine,Female,65,15,Yes,No,English,3,3,5,3,3,4,2,4,2,5,4,3,No,,3,3.42
+PCP-0067,Dr. Abigail Rivera,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Male,50,7,Yes,Yes,English,1,4,4,4,4,2,3,2,5,4,3,2,No,,3,3.17
+PCP-0068,Dr. Caleb Sullivan,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,55,12,Yes,No,English,3,3,4,4,5,3,2,4,4,4,4,4,No,,4,3.67
+PCP-0069,Dr. Samuel Foster,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Male,54,13,Yes,Yes,English; Spanish; French,4,3,1,2,1,4,3,4,5,3,3,4,No,,3,3.08
+PCP-0070,Dr. Natalie Hamilton,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,General Practice,Female,51,4,Yes,Yes,English; Spanish; French,3,2,3,2,5,4,4,5,4,3,5,4,No,,4,3.67
+PCP-0071,Dr. Chloe Bennett,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,49,21,Yes,Yes,English; French,4,5,3,2,3,3,4,5,1,4,3,3,No,,3,3.33
+PCP-0072,Dr. Hannah Reynolds,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Female,53,27,No,Yes,English; German,2,3,5,3,4,4,3,5,5,3,4,3,No,,4,3.67
+PCP-0073,Dr. Nathan Owens,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,38,11,Yes,Yes,English; French,3,1,4,4,2,3,5,3,2,4,5,3,Yes,Moderate,3,3.25
+PCP-0074,Dr. Isabella Bryant,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Family Medicine,Female,53,15,No,Yes,English; Spanish,4,4,3,4,3,4,4,4,2,5,3,3,No,,4,3.58
+PCP-0075,Dr. Abigail Morgan,TriHealth,Bethesda North Medical Office,Cincinnati,Internal Medicine,Female,44,3,No,No,English; Spanish,1,4,4,1,4,3,4,2,4,3,5,2,No,,3,3.08
+PCP-0076,Dr. Benjamin Butler,Kettering Health,Kettering Health Oakwood Office,Dayton,Family Medicine,Female,60,16,No,No,English; Arabic,3,2,5,5,3,4,4,4,4,3,2,5,No,,4,3.67
+PCP-0077,Dr. Elijah Ramirez,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,36,1,Yes,Yes,English,5,4,3,3,4,5,5,4,4,2,2,5,No,,4,3.83
+PCP-0078,Dr. Madison Powell,TriHealth,Western Hills Primary Care,Cincinnati,General Practice,Female,58,7,Yes,No,English; German,4,1,2,4,1,2,4,4,4,3,4,3,No,,3,3.0
+PCP-0079,Dr. Julian Owens,Mercy Health,Mercy Health - Mason Office,Cincinnati,General Practice,Male,33,2,Yes,No,English; Hindi,3,4,4,5,4,4,2,3,3,3,5,3,No,,4,3.58
+PCP-0080,Dr. Morgan Parker,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,61,10,Yes,Yes,English; French,5,4,4,4,4,4,3,4,3,1,4,2,No,,4,3.5
+PCP-0081,Dr. Logan Foster,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Family Medicine,Female,40,1,No,Yes,English,5,5,5,3,1,5,3,5,5,5,3,3,No,,4,4.0
+PCP-0082,Dr. Mia Rivera,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,32,5,Yes,Yes,English,5,3,2,4,5,4,4,2,4,5,2,4,No,,4,3.67
+PCP-0083,Dr. Sophia Ross,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Female,59,21,No,No,English; Urdu,5,4,4,4,3,3,4,4,5,5,4,4,Yes,Minor,4,4.08
+PCP-0084,Dr. Avery Fisher,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,45,12,Yes,Yes,English; Urdu,4,4,4,4,5,3,3,2,4,1,3,4,No,,3,3.42
+PCP-0085,Dr. Sophia Wallace,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,36,3,Yes,No,English; French,3,4,1,1,5,3,2,4,4,3,4,2,No,,3,3.0
+PCP-0086,Dr. Charlotte Sullivan,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,46,2,Yes,Yes,English; Spanish,2,4,4,4,4,5,4,3,4,3,3,2,No,,4,3.5
+PCP-0087,Dr. Casey Flores,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,65,1,Yes,No,English; American Sign Language,1,5,5,4,3,2,2,3,4,4,4,3,No,,3,3.33
+PCP-0088,Dr. Leah Ford,TriHealth,Bethesda North Medical Office,Cincinnati,Internal Medicine,Male,52,7,Yes,Yes,English; Spanish; French,5,4,4,4,3,3,3,4,1,2,1,1,No,,3,2.92
+PCP-0089,Dr. Daniel Bailey,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,41,15,Yes,Yes,English; Spanish,5,4,3,2,4,3,2,3,3,4,4,1,No,,3,3.17
+PCP-0090,Dr. Isabella Peterson,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Female,54,28,Yes,Yes,English; Spanish,3,4,4,5,4,2,2,4,1,4,5,4,No,,4,3.5
+PCP-0091,Dr. Jordan Foster,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Male,47,3,No,Yes,English; American Sign Language,3,4,3,4,5,3,5,5,3,2,2,1,No,,3,3.33
+PCP-0092,Dr. Lily Collins,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,46,2,Yes,Yes,English; Urdu,2,4,2,3,5,1,4,3,2,4,4,5,No,,3,3.25
+PCP-0093,Dr. Noah Griffin,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,63,35,Yes,No,English,4,4,3,2,4,4,5,3,3,4,3,5,No,,4,3.67
+PCP-0094,Dr. Wyatt Long,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,49,17,Yes,Yes,English; French,5,3,4,4,2,5,4,5,3,5,3,1,No,,4,3.67
+PCP-0095,Dr. Owen Murphy,Mercy Health,Mercy Health - Springboro Office,Dayton,Family Medicine,Male,66,20,Yes,No,English; Spanish,5,2,3,5,5,4,4,3,3,3,4,4,No,,4,3.75
+PCP-0096,Dr. Leah Rogers,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Female,62,31,No,No,English; Spanish,4,4,2,4,2,4,3,5,3,2,2,4,No,,3,3.25
+PCP-0097,Dr. Riley Butler,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,49,8,No,Yes,English; Spanish,4,2,2,4,2,5,4,2,2,5,3,3,No,,3,3.17
+PCP-0098,Dr. Andrew Flores,Mercy Health,Mercy Health - North Dayton Office,Dayton,Internal Medicine,Female,54,16,Yes,Yes,English; Spanish; French,4,5,5,4,3,2,4,4,3,5,2,4,No,,4,3.75
+PCP-0099,Dr. Zoe Alexander,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,63,30,Yes,Yes,English; Hindi,1,3,2,2,2,4,4,4,5,3,3,5,No,,3,3.17
+PCP-0100,Dr. Mia Diaz,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,62,28,No,Yes,English; Spanish,3,5,1,5,1,5,4,5,2,4,5,4,No,,4,3.67
+PCP-0101,Dr. Drew Price,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,45,9,Yes,Yes,English; Spanish,4,4,3,4,4,5,1,3,5,5,3,4,No,,4,3.75
+PCP-0102,Dr. Andrew Bryant,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Male,43,3,Yes,Yes,English,3,3,3,3,4,2,5,5,4,4,3,4,No,,4,3.58
+PCP-0103,Dr. Daniel Ford,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,54,16,Yes,Yes,English; German,4,2,5,5,5,4,4,3,5,5,1,1,No,,4,3.67
+PCP-0104,Dr. Madison Butler,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,61,15,Yes,Yes,English; Arabic,3,4,5,2,4,3,5,5,5,3,3,3,No,,4,3.75
+PCP-0105,Dr. Morgan Rivera,Kettering Health,Kettering Health Englewood Office,Dayton,Internal Medicine,Female,31,4,Yes,Yes,English,2,5,4,5,5,4,4,5,5,3,3,2,No,,4,3.92
+PCP-0106,Dr. Abigail Parker,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Male,51,25,No,Yes,English,5,4,3,4,4,3,2,4,4,4,4,5,No,,4,3.83
+PCP-0107,Dr. Grace Fisher,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,34,1,Yes,No,English; Arabic,4,4,5,3,2,1,4,4,4,3,2,1,No,,3,3.08
+PCP-0108,Dr. Nora Carter,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,46,12,Yes,Yes,English,3,4,3,3,5,3,4,4,3,4,5,5,No,,4,3.83
+PCP-0109,Dr. Eleanor Foster,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,55,23,Yes,Yes,English; Hindi,2,5,4,3,3,5,4,3,4,3,2,2,No,,3,3.33
+PCP-0110,Dr. Elijah Howard,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,52,18,Yes,Yes,English; Spanish,2,2,2,4,3,3,5,3,4,2,3,1,No,,3,2.83
+PCP-0111,Dr. Henry Flores,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Internal Medicine,Male,39,7,Yes,Yes,English; German,2,3,2,2,2,3,3,3,4,4,1,4,No,,3,2.75
+PCP-0112,Dr. Hannah Murphy,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Male,45,3,Yes,Yes,English; Arabic,4,2,5,5,2,3,4,4,3,3,3,4,No,,4,3.5
+PCP-0113,Dr. Mia Owens,TriHealth,Oakley Primary Care,Cincinnati,Internal Medicine,Male,51,9,No,Yes,English; French,4,3,3,4,1,3,4,5,4,4,2,3,No,,3,3.33
+PCP-0114,Dr. Nora Howard,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,60,32,Yes,Yes,English; Mandarin,4,3,3,3,1,3,3,3,2,5,4,4,No,,3,3.17
+PCP-0115,Dr. Jamie Ford,Mercy Health,Mercy Health - Mason Office,Cincinnati,Family Medicine,Male,65,22,Yes,Yes,English,4,4,2,4,4,4,3,2,3,3,4,4,No,,3,3.42
+PCP-0116,Dr. Mason Ramirez,Mercy Health,Mercy Health - North Dayton Office,Dayton,General Practice,Male,42,7,Yes,Yes,English; American Sign Language,3,5,4,3,2,2,3,2,3,3,2,5,No,,3,3.08
+PCP-0117,Dr. Avery Patterson,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Female,47,2,No,Yes,English; Mandarin,2,4,3,5,2,3,5,5,4,3,2,4,No,,4,3.5
+PCP-0118,Dr. Caleb Wallace,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Female,41,1,Yes,No,English; Spanish,5,4,4,3,4,3,3,3,4,3,2,4,No,,4,3.5
+PCP-0119,Dr. Evelyn Bryant,TriHealth,Blue Ash Primary Care,Cincinnati,Internal Medicine,Female,35,4,Yes,Yes,English; Spanish,3,4,2,4,4,2,3,2,2,5,3,4,No,,3,3.17
+PCP-0120,Dr. Mia Ramirez,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,33,5,No,Yes,English; Spanish,3,4,4,4,3,3,3,5,5,5,2,4,No,,4,3.75
+PCP-0121,Dr. Charlotte Diaz,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,58,31,Yes,Yes,English; Spanish,5,3,2,4,4,5,2,4,3,2,2,4,No,,3,3.33
+PCP-0122,Dr. Evelyn Alexander,Mercy Health,Mercy Health - North Dayton Office,Dayton,Internal Medicine,Male,57,4,Yes,Yes,English,4,4,3,5,3,4,3,3,3,3,4,4,No,,4,3.58
+PCP-0123,Dr. Cameron Alexander,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,General Practice,Male,58,8,Yes,Yes,English; French,3,5,3,4,5,4,2,5,4,3,2,4,No,,4,3.67
+PCP-0124,Dr. Taylor Hamilton,TriHealth,West Chester Primary Care,Cincinnati,General Practice,Female,46,1,Yes,No,English; Arabic,4,4,5,4,2,3,3,4,1,4,4,5,No,,4,3.58
+PCP-0125,Dr. Liam Fisher,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,58,18,Yes,Yes,English; Spanish,3,5,2,5,2,3,4,2,3,4,4,4,No,,3,3.42
+PCP-0126,Dr. Andrew Perry,TriHealth,Springdale Family Medicine,Cincinnati,Family Medicine,Female,61,19,Yes,Yes,English; Spanish,4,4,3,3,3,5,4,3,3,5,2,4,No,,4,3.58
+PCP-0127,Dr. Morgan Ward,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Male,64,30,Yes,Yes,English; French,4,4,1,5,5,4,4,5,4,2,4,4,No,,4,3.83
+PCP-0128,Dr. Benjamin Brooks,TriHealth,Blue Ash Primary Care,Cincinnati,Internal Medicine,Female,58,32,Yes,No,English; Spanish,3,4,5,5,3,2,5,5,2,5,5,4,No,,4,4.0
+PCP-0129,Dr. Grace Bailey,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,59,8,Yes,Yes,English; Spanish,4,3,2,3,4,1,3,3,4,5,3,3,No,,3,3.17
+PCP-0130,Dr. Avery Richardson,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,62,9,No,Yes,English; Hindi,4,3,3,3,2,2,4,3,5,3,4,4,No,,3,3.33
+PCP-0131,Dr. Liam Collins,Kettering Health,Kettering Health Oakwood Office,Dayton,Internal Medicine,Male,61,10,Yes,Yes,English; French,1,4,2,5,2,3,2,5,4,4,2,4,No,,3,3.17
+PCP-0132,Dr. Casey Barnes,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Male,44,14,Yes,Yes,English; Arabic,3,5,3,3,1,3,4,2,4,3,4,3,No,,3,3.17
+PCP-0133,Dr. Casey Reynolds,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,51,4,No,Yes,English,3,4,2,3,5,5,3,3,4,3,1,2,No,,3,3.17
+PCP-0134,Dr. Hannah Coleman,Mercy Health,Mercy Health - Centerville Office,Dayton,General Practice,Male,55,21,Yes,Yes,English; Arabic,4,4,1,3,3,4,1,2,4,2,4,3,No,,3,2.92
+PCP-0135,Dr. Taylor Murphy,TriHealth,Blue Ash Primary Care,Cincinnati,Family Medicine,Female,44,3,Yes,Yes,English; Mandarin,2,3,4,5,5,3,4,3,3,5,1,2,No,,3,3.33
+PCP-0136,Dr. Leah Wallace,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,57,5,Yes,Yes,English,3,1,3,4,3,5,4,3,3,3,4,3,No,,3,3.25
+PCP-0137,Dr. Abigail Sullivan,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Female,44,15,Yes,Yes,English; Spanish,4,3,4,3,3,5,4,2,5,4,5,4,No,,4,3.83
+PCP-0138,Dr. Grace Hayes,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,49,21,No,Yes,English,3,1,3,4,4,3,2,5,5,4,2,3,No,,3,3.25
+PCP-0139,Dr. Morgan Alexander,TriHealth,Blue Ash Primary Care,Cincinnati,Family Medicine,Male,48,1,No,Yes,English; Spanish; French,1,5,2,4,3,4,4,5,3,1,2,5,No,,3,3.25
+PCP-0140,Dr. Drew Diaz,Kettering Health,Kettering Health Springboro Office,Dayton,Internal Medicine,Male,44,12,Yes,Yes,English; Mandarin,5,4,4,4,2,5,3,3,4,1,2,4,No,,3,3.42
+PCP-0141,Dr. Olivia Collins,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,49,15,Yes,Yes,English; Spanish,2,4,3,3,3,3,4,3,4,3,4,5,No,,3,3.42
+PCP-0142,Dr. Noah Foster,TriHealth,Mason Primary Care Center,Cincinnati,General Practice,Male,63,33,No,No,English; German,4,3,1,3,4,2,4,4,3,4,2,2,Yes,Minor,3,3.0
+PCP-0143,Dr. Gabriel Ford,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,55,28,No,Yes,English; French,4,4,4,3,3,4,4,4,3,4,3,2,No,,4,3.5
+PCP-0144,Dr. Henry Woods,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,General Practice,Male,53,4,Yes,Yes,English,5,2,5,3,3,4,5,4,4,4,4,5,No,,4,4.0
+PCP-0145,Dr. Mason Fisher,TriHealth,Montgomery Primary Care,Cincinnati,Family Medicine,Female,32,1,Yes,Yes,English; French,3,4,3,5,5,1,4,5,3,4,5,1,No,,4,3.58
+PCP-0146,Dr. Amelia Mitchell,Kettering Health,Kettering Health Englewood Office,Dayton,Internal Medicine,Male,56,19,Yes,Yes,English; American Sign Language,4,3,5,5,5,3,5,5,3,5,1,4,No,,4,4.0
+PCP-0147,Dr. Henry Brooks,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,45,12,Yes,Yes,English; Spanish,3,2,2,4,3,4,2,3,4,4,3,4,Yes,Moderate,3,3.17
+PCP-0148,Dr. Zoe Ward,Mercy Health,Mercy Health - Springboro Office,Dayton,Internal Medicine,Female,31,1,No,Yes,English,5,4,3,1,5,1,5,4,5,4,5,3,No,,4,3.75
+PCP-0149,Dr. Olivia Foster,Mercy Health,Mercy Health - North Dayton Office,Dayton,Family Medicine,Female,51,25,Yes,No,English; Urdu,4,3,3,4,5,5,4,3,3,4,3,2,Yes,Minor,4,3.58
+PCP-0150,Dr. Chloe Foster,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Family Medicine,Female,52,26,No,Yes,English,3,3,3,3,1,1,5,3,3,4,3,5,No,,3,3.08
+PCP-0151,Dr. Evelyn Butler,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,62,7,Yes,Yes,English; Spanish; French,4,2,3,5,5,3,4,2,5,3,5,4,No,,4,3.75
+PCP-0152,Dr. Riley Morgan,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,55,14,Yes,Yes,English,4,4,3,2,3,3,4,3,2,5,5,5,No,,4,3.58
+PCP-0153,Dr. Jamie Graham,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,50,13,No,Yes,English; Spanish,5,2,3,4,4,2,4,3,3,4,4,4,No,,4,3.5
+PCP-0154,Dr. Liam Flores,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Internal Medicine,Male,43,14,Yes,Yes,English; Spanish,2,5,3,2,5,5,5,4,4,4,2,3,No,,4,3.67
+PCP-0155,Dr. Zoe Parker,TriHealth,Montgomery Primary Care,Cincinnati,Family Medicine,Male,60,5,Yes,Yes,English; Mandarin,3,3,4,4,2,3,4,2,5,4,4,4,No,,4,3.5
+PCP-0156,Dr. Ethan Hayes,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Internal Medicine,Male,37,7,Yes,Yes,English; Mandarin,5,3,4,4,3,5,4,4,5,5,4,5,Yes,Moderate,4,4.25
+PCP-0157,Dr. Elijah Jenkins,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Family Medicine,Male,60,15,No,Yes,English; Spanish,4,4,4,4,2,5,5,1,5,2,3,4,No,,4,3.58
+PCP-0158,Dr. Noah Cook,Kettering Health,Kettering Health Oakwood Office,Dayton,Family Medicine,Male,65,2,Yes,Yes,English; Spanish,2,4,5,4,1,3,4,5,4,3,4,4,No,,4,3.58
+PCP-0159,Dr. Henry Rogers,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,55,3,Yes,Yes,English; French,4,2,4,4,5,3,4,5,2,5,4,2,No,,4,3.67
+PCP-0160,Dr. Hannah Alexander,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Female,66,6,No,Yes,English; Spanish,3,4,2,4,3,4,1,5,5,5,4,2,No,,4,3.5
+PCP-0161,Dr. Eleanor Parker,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Male,37,6,Yes,Yes,English; Spanish,4,1,1,3,4,4,4,3,3,5,3,3,No,,3,3.17
+PCP-0162,Dr. Isaac Peterson,TriHealth,Clifton Primary Care,Cincinnati,Internal Medicine,Male,38,5,Yes,Yes,English,2,4,4,3,2,4,4,3,5,2,3,5,No,,3,3.42
+PCP-0163,Dr. Lily Flores,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Male,52,3,Yes,Yes,English; German,3,4,3,3,5,3,5,3,3,1,4,3,No,,3,3.33
+PCP-0164,Dr. Mason Brooks,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Internal Medicine,Female,48,4,Yes,No,English; Arabic,5,3,5,3,5,4,4,5,4,4,2,1,No,,4,3.75
+PCP-0165,Dr. Riley Ross,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,67,26,Yes,Yes,English,5,4,4,4,2,2,4,3,3,4,2,4,No,,3,3.42
+PCP-0166,Dr. Eleanor Price,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Female,52,12,Yes,No,English,3,4,3,3,1,2,3,3,4,3,4,5,No,,3,3.17
+PCP-0167,Dr. Leah Murphy,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Male,61,30,Yes,Yes,English; Spanish; French,4,1,4,2,3,5,2,4,4,4,4,1,No,,3,3.17
+PCP-0168,Dr. Henry Washington,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Male,58,5,Yes,Yes,English; Spanish,3,4,2,3,1,2,3,2,4,4,4,3,No,,3,2.92
+PCP-0169,Dr. Taylor Washington,TriHealth,Blue Ash Primary Care,Cincinnati,Internal Medicine,Male,34,2,Yes,Yes,English; German,2,2,4,4,1,5,2,4,4,5,4,4,No,,3,3.42
+PCP-0170,Dr. Isaac Brooks,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Female,50,20,Yes,Yes,English; Hindi,3,4,2,5,4,4,3,4,4,4,2,2,No,,3,3.42
+PCP-0171,Dr. Noah Wallace,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,58,29,Yes,Yes,English; Spanish,3,2,5,3,5,3,3,4,4,4,4,4,No,,4,3.67
+PCP-0172,Dr. Eleanor Price,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Family Medicine,Male,51,3,Yes,Yes,English; Mandarin,3,5,5,4,3,4,2,1,3,3,5,4,No,,4,3.5
+PCP-0173,Dr. Zoe Long,TriHealth,Montgomery Primary Care,Cincinnati,Family Medicine,Male,52,10,No,Yes,English; Mandarin,4,3,3,3,5,1,5,4,3,4,4,5,No,,4,3.67
+PCP-0174,Dr. Andrew Barnes,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Family Medicine,Male,63,6,Yes,Yes,English; Spanish,5,3,3,4,5,3,4,4,4,2,4,5,Yes,Minor,4,3.83
+PCP-0175,Dr. Eleanor Long,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Female,34,5,No,Yes,English; Spanish; French,2,3,5,3,5,4,3,5,3,4,3,4,No,,4,3.67
+PCP-0176,Dr. James Peterson,TriHealth,Kenwood Primary Care,Cincinnati,General Practice,Female,58,3,Yes,Yes,English; Arabic,2,3,5,3,4,3,4,2,5,3,3,2,No,,3,3.25
+PCP-0177,Dr. Chloe Powell,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,42,12,Yes,Yes,English; Spanish,2,4,3,5,3,3,4,4,2,2,1,4,No,,3,3.08
+PCP-0178,Dr. Jamie Richardson,Kettering Health,Kettering Health Xenia Office,Dayton,Internal Medicine,Male,38,5,Yes,Yes,English,4,3,5,4,4,5,3,2,3,2,4,5,No,,4,3.67
+PCP-0179,Dr. Benjamin Parker,TriHealth,Norwood Primary Care,Cincinnati,Internal Medicine,Female,62,10,No,Yes,English; Spanish; French,1,2,3,5,3,4,1,2,5,5,1,5,No,,3,3.08
+PCP-0180,Dr. Drew Mitchell,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Female,35,6,Yes,Yes,English; Arabic,4,5,3,4,4,4,2,1,3,4,3,4,No,,3,3.42
+PCP-0181,Dr. Samuel Alexander,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,38,12,Yes,Yes,English,5,2,4,3,5,2,4,5,5,4,4,4,No,,4,3.92
+PCP-0182,Dr. Abigail Carter,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Male,45,10,Yes,Yes,English; American Sign Language,5,4,1,5,4,4,3,4,3,4,2,4,No,,4,3.58
+PCP-0183,Dr. Chloe Howard,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Internal Medicine,Female,39,5,Yes,Yes,English,5,1,5,3,5,4,4,4,5,3,3,4,No,,4,3.83
+PCP-0184,Dr. Ethan Bailey,TriHealth,Good Samaritan Medical Office,Cincinnati,Family Medicine,Male,54,28,Yes,Yes,English,4,4,4,3,4,2,4,1,3,3,3,4,No,,3,3.25
+PCP-0185,Dr. Henry Woods,Kettering Health,Kettering Health Xenia Office,Dayton,Internal Medicine,Male,67,22,Yes,Yes,English,3,3,3,3,3,2,4,4,4,3,3,5,No,,3,3.33
+PCP-0186,Dr. Logan Coleman,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Female,34,8,Yes,Yes,English; Spanish,4,3,1,3,3,3,4,4,4,4,4,4,No,,3,3.42
+PCP-0187,Dr. Logan Ford,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Family Medicine,Male,42,10,Yes,Yes,English; Hindi,5,1,3,1,4,5,3,5,2,5,3,2,No,,3,3.25
+PCP-0188,Dr. Eleanor Ramirez,Mercy Health,Mercy Health - Centerville Office,Dayton,Internal Medicine,Male,41,8,Yes,Yes,English; Mandarin,4,3,3,3,4,4,3,4,4,3,3,2,No,,3,3.33
+PCP-0189,Dr. Samuel Cook,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Male,50,22,Yes,Yes,English; Spanish,3,4,3,4,4,2,4,3,5,4,4,4,No,,4,3.67
+PCP-0190,Dr. James Mitchell,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,General Practice,Female,33,1,Yes,Yes,English,1,4,5,4,4,5,3,3,4,3,5,5,No,,4,3.83
+PCP-0191,Dr. Nathan Reynolds,TriHealth,Mason Primary Care Center,Cincinnati,Internal Medicine,Female,53,13,No,Yes,English; German,3,3,4,3,5,3,4,2,4,3,4,2,No,,3,3.33
+PCP-0192,Dr. Zoe Foster,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Female,50,21,Yes,No,English; French,4,5,3,2,1,4,4,4,3,3,4,4,No,,3,3.42
+PCP-0193,Dr. Isaac Washington,TriHealth,Norwood Primary Care,Cincinnati,Family Medicine,Female,43,10,Yes,No,English; American Sign Language,5,2,4,3,3,4,4,5,2,2,4,4,No,,4,3.5
+PCP-0194,Dr. Caleb Ramirez,Kettering Health,Kettering Health Miamisburg Office,Dayton,Internal Medicine,Male,52,23,Yes,Yes,English; Mandarin,3,2,2,5,3,3,3,3,2,4,2,4,No,,3,3.0
+PCP-0195,Dr. Zoe Morgan,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,42,5,Yes,Yes,English; Spanish,3,4,5,4,4,3,3,4,5,4,4,4,No,,4,3.92
+PCP-0196,Dr. James Butler,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Male,55,23,Yes,Yes,English,3,2,4,5,2,4,3,4,2,3,4,3,Yes,Moderate,3,3.25
+PCP-0197,Dr. Madison Murphy,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Female,67,12,Yes,Yes,English; French,4,4,5,3,3,2,5,5,4,5,4,4,No,,4,4.0
+PCP-0198,Dr. Natalie Graham,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,48,3,Yes,Yes,English; Spanish,2,4,2,5,4,4,1,3,3,3,2,5,No,,3,3.17
+PCP-0199,Dr. Jordan Brooks,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,40,11,Yes,No,English; French,4,3,3,3,4,4,5,4,5,5,3,5,No,,4,4.0
+PCP-0200,Dr. Evelyn Hughes,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Female,46,7,Yes,Yes,English; Arabic,2,4,3,5,5,4,4,3,2,3,2,4,No,,3,3.42
+PCP-0201,Dr. Casey Murphy,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Male,49,15,Yes,Yes,English; Spanish,3,5,4,5,2,5,5,4,4,4,2,4,No,,4,3.92
+PCP-0202,Dr. Mia Price,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,55,5,Yes,Yes,English; Spanish,3,2,3,2,1,2,5,4,5,3,3,4,No,,3,3.08
+PCP-0203,Dr. Madison Barnes,TriHealth,Liberty Township Primary Care,Cincinnati,General Practice,Male,56,8,No,No,English; Mandarin,3,2,4,3,4,4,2,2,4,3,2,5,No,,3,3.17
+PCP-0204,Dr. Morgan Richardson,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,General Practice,Male,61,2,Yes,Yes,English,2,4,5,3,2,2,3,2,4,2,4,5,No,,3,3.17
+PCP-0205,Dr. Logan Howard,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Family Medicine,Male,60,19,Yes,No,English; Spanish,4,4,3,4,4,3,2,5,3,3,3,3,No,,3,3.42
+PCP-0206,Dr. Jamie Morgan,TriHealth,Clifton Primary Care,Cincinnati,Internal Medicine,Male,53,18,Yes,Yes,English; Spanish,5,4,4,1,3,4,1,3,4,2,4,3,Yes,Moderate,3,3.17
+PCP-0207,Dr. Noah Hughes,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Male,65,24,Yes,Yes,English,1,3,5,4,5,4,2,4,3,5,2,4,No,,4,3.5
+PCP-0208,Dr. Noah Ross,Mercy Health,Mercy Health - Norwood Office,Cincinnati,General Practice,Male,38,6,No,Yes,English; Mandarin,2,3,4,3,3,3,3,4,5,5,4,3,No,,4,3.5
+PCP-0209,Dr. Samuel Woods,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,66,20,Yes,Yes,English; Urdu,4,3,3,5,1,5,3,4,4,5,4,4,No,,4,3.75
+PCP-0210,Dr. Lucas Price,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Male,67,37,Yes,Yes,English; Arabic,2,4,2,4,4,4,1,2,4,2,2,1,No,,3,2.67
+PCP-0211,Dr. Leah Hughes,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,37,4,Yes,Yes,English,5,4,3,3,3,4,4,3,2,2,4,4,No,,3,3.42
+PCP-0212,Dr. Abigail Rogers,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Male,38,9,Yes,Yes,English; Spanish,3,1,2,5,3,4,4,3,3,2,4,4,No,,3,3.17
+PCP-0213,Dr. Harper West,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Male,46,20,Yes,No,English,4,4,1,5,4,3,5,4,4,4,4,4,Yes,Minor,4,3.83
+PCP-0214,Dr. Logan Cook,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Male,60,23,Yes,No,English; French,2,3,5,3,3,3,3,4,5,3,2,3,No,,3,3.25
+PCP-0215,Dr. Abigail Cooper,Kettering Health,Kettering Health Springboro Office,Dayton,Internal Medicine,Male,32,3,No,Yes,English; Mandarin,5,4,3,4,5,5,5,3,4,3,5,4,No,,4,4.17
+PCP-0216,Dr. Morgan Hayes,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Female,36,10,Yes,Yes,English; French,4,4,2,4,5,5,1,2,2,4,4,3,No,,3,3.33
+PCP-0217,Dr. Grace Graham,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Female,38,1,No,No,English; German,4,5,4,4,4,4,3,4,4,5,4,4,No,,4,4.08
+PCP-0218,Dr. Olivia Powell,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,48,21,Yes,Yes,English; Mandarin,2,3,1,3,4,5,2,3,4,3,4,4,No,,3,3.17
+PCP-0219,Dr. Alex Rogers,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,55,26,Yes,No,English,4,3,3,4,4,1,4,1,4,3,5,3,No,,3,3.25
+PCP-0220,Dr. Samuel Butler,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Male,63,32,No,Yes,English; Hindi,3,2,3,5,5,3,3,4,5,4,3,3,No,,4,3.58
+PCP-0221,Dr. Elijah Ross,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Internal Medicine,Female,51,10,Yes,Yes,English; Arabic,4,1,4,3,4,2,4,4,4,2,4,4,No,,3,3.33
+PCP-0222,Dr. Noah Bell,TriHealth,Anderson Primary Care,Cincinnati,Family Medicine,Female,41,3,Yes,No,English,4,4,4,4,3,5,4,2,2,3,4,4,No,,4,3.58
+PCP-0223,Dr. Isaac Gibson,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Male,53,23,Yes,Yes,English; Spanish,4,4,3,2,3,3,2,3,4,4,5,5,No,,4,3.5
+PCP-0224,Dr. Benjamin Woods,TriHealth,Blue Ash Primary Care,Cincinnati,Family Medicine,Male,53,20,Yes,No,English; Mandarin,4,3,4,4,2,3,5,3,4,4,3,3,No,,4,3.5
+PCP-0225,Dr. Lily Foster,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Female,43,8,Yes,Yes,English; French,3,1,1,5,3,4,3,5,3,3,5,5,No,,3,3.42
+PCP-0226,Dr. Cameron Ross,TriHealth,Clifton Primary Care,Cincinnati,Family Medicine,Male,66,35,Yes,Yes,English,3,4,3,4,2,2,4,4,3,4,4,2,No,,3,3.25
+PCP-0227,Dr. Charlotte Bennett,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,62,27,Yes,Yes,English; Spanish,4,2,4,4,5,2,2,3,3,3,5,3,No,,3,3.33
+PCP-0228,Dr. Taylor Richardson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Female,57,12,Yes,Yes,English,3,4,3,4,2,4,1,2,5,2,4,3,No,,3,3.08
+PCP-0229,Dr. Abigail Morgan,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Male,56,12,No,Yes,English; Mandarin,3,5,1,4,5,4,5,2,3,3,4,5,No,,4,3.67
+PCP-0230,Dr. Samuel Coleman,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Female,64,26,Yes,Yes,English; Mandarin,3,4,3,4,3,5,4,3,2,2,3,3,Yes,Minor,3,3.25
+PCP-0231,Dr. Jordan Bailey,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Female,45,15,Yes,Yes,English; Arabic,5,4,4,2,5,4,2,4,4,2,3,4,No,,4,3.58
+PCP-0232,Dr. Morgan Morgan,TriHealth,Bethesda North Medical Office,Cincinnati,Family Medicine,Male,58,4,Yes,Yes,English,2,5,5,4,3,3,4,4,2,4,4,3,No,,4,3.58
+PCP-0233,Dr. Benjamin Bell,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Family Medicine,Male,66,21,Yes,Yes,English; Spanish; French,2,4,3,3,2,3,4,4,3,5,5,5,Yes,Minor,4,3.58
+PCP-0234,Dr. Casey Bell,TriHealth,Kenwood Primary Care,Cincinnati,Internal Medicine,Male,57,18,Yes,No,English; Spanish,3,3,5,4,1,2,3,5,4,4,2,4,No,,3,3.33
+PCP-0235,Dr. Drew Long,Mercy Health,Mercy Health - Beavercreek Office,Dayton,General Practice,Male,45,8,Yes,Yes,English; French,5,3,4,5,3,4,3,4,4,4,4,3,Yes,Moderate,4,3.83
+PCP-0236,Dr. Taylor Reynolds,TriHealth,Western Hills Primary Care,Cincinnati,Family Medicine,Female,58,24,Yes,Yes,English; Spanish,5,4,2,4,4,3,5,5,3,5,2,3,No,,4,3.75
+PCP-0237,Dr. Emma Ford,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Male,65,14,Yes,No,English; Spanish; French,3,5,4,2,3,4,2,5,4,4,5,3,No,,4,3.67
+PCP-0238,Dr. Ethan Bell,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Male,45,7,Yes,Yes,English; Spanish,5,4,4,2,5,3,2,1,4,4,4,5,No,,4,3.58
+PCP-0239,Dr. Lily Peterson,TriHealth,Mt. Auburn Primary Care,Cincinnati,General Practice,Male,59,7,No,Yes,English; Spanish,2,4,3,5,4,4,4,3,3,5,3,3,No,,4,3.58
+PCP-0240,Dr. Hannah Jenkins,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,67,38,Yes,Yes,English; Spanish,4,5,3,2,4,5,2,3,2,3,3,4,No,,3,3.33
+PCP-0241,Dr. Abigail Graham,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Male,61,32,Yes,Yes,English; Mandarin,4,4,3,5,3,5,4,2,4,3,4,2,No,,4,3.58
+PCP-0242,Dr. Henry Howard,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Female,33,7,Yes,Yes,English,2,5,3,5,3,4,4,4,3,3,1,3,No,,3,3.33
+PCP-0243,Dr. Harper Carter,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Male,60,32,Yes,Yes,English; French,4,5,5,4,4,4,3,5,4,4,2,3,No,,4,3.92
+PCP-0244,Dr. Amelia Perry,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Family Medicine,Female,41,2,No,Yes,English; French,3,5,4,3,5,2,3,1,4,5,3,5,No,,4,3.58
+PCP-0245,Dr. Cameron Perry,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,66,16,No,Yes,English; American Sign Language,3,5,4,4,1,5,4,3,5,3,5,2,No,,4,3.67
+PCP-0246,Dr. Chloe Mitchell,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Internal Medicine,Male,30,2,Yes,No,English; American Sign Language,4,4,2,3,1,3,3,4,3,3,4,1,No,,3,2.92
+PCP-0247,Dr. Liam Carter,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,66,31,Yes,No,English; French,5,5,4,4,5,3,2,3,4,1,4,5,No,,4,3.75
+PCP-0248,Dr. Daniel Morgan,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,55,3,Yes,Yes,English; French,5,4,2,5,4,2,2,5,4,5,5,4,No,,4,3.92
+PCP-0249,Dr. Andrew Murphy,Kettering Health,Kettering Health Centerville Office,Dayton,Family Medicine,Female,62,23,Yes,Yes,English; Hindi,4,3,3,3,4,4,5,3,4,4,4,4,Yes,Minor,4,3.75
+PCP-0250,Dr. Andrew Griffin,TriHealth,Norwood Primary Care,Cincinnati,Family Medicine,Male,61,15,Yes,No,English; French,3,4,2,3,4,4,5,4,4,4,4,2,No,,4,3.58
+PCP-0251,Dr. Avery Bell,TriHealth,Western Hills Primary Care,Cincinnati,Internal Medicine,Female,35,5,Yes,Yes,English; Spanish,3,3,3,1,2,3,5,3,4,3,4,3,No,,3,3.08
+PCP-0252,Dr. Eleanor Alexander,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,38,2,Yes,Yes,English,3,4,1,1,3,1,2,3,4,4,4,3,No,,3,2.75
+PCP-0253,Dr. Drew Cooper,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Female,48,14,Yes,Yes,English,5,3,2,4,2,3,4,5,4,4,5,2,No,,4,3.58
+PCP-0254,Dr. Hannah Alexander,TriHealth,Western Hills Primary Care,Cincinnati,Family Medicine,Female,40,7,Yes,Yes,English; German,3,3,3,3,5,4,4,3,5,5,5,1,No,,4,3.67
+PCP-0255,Dr. Owen Alexander,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,49,1,No,Yes,English; Spanish,4,2,3,2,4,4,2,3,3,3,2,3,No,,3,2.92
+PCP-0256,Dr. Lily Bailey,TriHealth,Clifton Primary Care,Cincinnati,Family Medicine,Male,60,21,Yes,Yes,English; Mandarin,4,2,2,3,5,4,4,3,4,1,4,5,No,,3,3.42
+PCP-0257,Dr. Isaac Ward,TriHealth,Liberty Township Primary Care,Cincinnati,Internal Medicine,Female,53,4,No,Yes,English; French,4,5,4,2,5,2,4,2,1,3,3,4,Yes,Minor,3,3.25
+PCP-0258,Dr. Lucas Reynolds,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Family Medicine,Male,34,7,Yes,Yes,English; Arabic,4,1,2,4,3,4,4,5,4,3,4,3,No,,3,3.42
+PCP-0259,Dr. Abigail Alexander,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Internal Medicine,Male,55,18,Yes,No,English; Hindi,3,4,3,4,5,5,5,3,3,4,3,4,No,,4,3.83
+PCP-0260,Dr. Alex Bennett,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,General Practice,Male,52,6,Yes,Yes,English; Spanish,4,4,3,2,3,2,5,3,2,1,4,4,No,,3,3.08
+PCP-0261,Dr. Benjamin Brooks,TriHealth,Finneytown Family Medicine,Cincinnati,Family Medicine,Female,58,24,Yes,Yes,English,3,2,3,3,4,4,3,3,5,3,4,2,No,,3,3.25
+PCP-0262,Dr. James Murphy,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,52,10,Yes,Yes,English,4,1,4,5,3,1,1,3,2,1,4,3,No,,3,2.67
+PCP-0263,Dr. Zoe Sullivan,TriHealth,Anderson Primary Care,Cincinnati,General Practice,Female,31,3,Yes,Yes,English; Mandarin,3,5,2,5,3,5,4,5,5,3,5,3,No,,4,4.0
+PCP-0264,Dr. James Bryant,TriHealth,Norwood Primary Care,Cincinnati,Family Medicine,Male,44,13,Yes,Yes,English; Mandarin,3,3,4,2,4,4,4,5,3,3,3,3,No,,3,3.42
+PCP-0265,Dr. Mason Murphy,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Female,43,9,Yes,No,English; Hindi,2,3,3,5,4,3,4,2,3,4,4,3,No,,3,3.33
+PCP-0266,Dr. Gabriel West,TriHealth,Mt. Auburn Primary Care,Cincinnati,Family Medicine,Female,63,21,Yes,Yes,English; American Sign Language,5,5,4,4,4,3,3,1,3,4,3,5,No,,4,3.67
+PCP-0267,Dr. Benjamin Alexander,Kettering Health,Kettering Health Oakwood Office,Dayton,Family Medicine,Female,35,3,Yes,Yes,English; Mandarin,5,4,4,5,2,4,2,4,3,5,5,2,No,,4,3.75
+PCP-0268,Dr. Liam Washington,TriHealth,Kenwood Primary Care,Cincinnati,Internal Medicine,Female,61,35,Yes,Yes,English; Spanish,3,5,4,5,4,3,3,3,4,3,4,4,No,,4,3.75
+PCP-0269,Dr. James Barnes,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,61,9,Yes,Yes,English; French,4,5,5,3,5,4,4,5,3,2,5,3,No,,4,4.0
+PCP-0270,Dr. Hannah Jenkins,TriHealth,Finneytown Family Medicine,Cincinnati,Internal Medicine,Female,48,2,Yes,Yes,English; French,5,5,2,5,3,4,4,5,1,3,4,4,No,,4,3.75
+PCP-0271,Dr. Owen Hamilton,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Male,64,24,Yes,Yes,English; Urdu,4,2,3,3,4,3,3,5,1,5,4,5,No,,4,3.5
+PCP-0272,Dr. Sophia Ford,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,58,17,Yes,No,English,3,1,4,5,4,2,4,4,4,4,5,4,No,,4,3.67
+PCP-0273,Dr. Eleanor Coleman,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Internal Medicine,Female,57,6,Yes,Yes,English; French,2,4,2,3,3,2,3,2,4,5,2,5,No,,3,3.08
+PCP-0274,Dr. Morgan Cooper,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,48,19,Yes,No,English; Mandarin,4,3,2,4,4,4,2,2,3,3,3,3,No,,3,3.08
+PCP-0275,Dr. Benjamin Long,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,45,5,Yes,No,English; French,4,5,3,5,3,3,3,4,5,4,3,4,No,,4,3.83
+PCP-0276,Dr. Andrew Owens,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Male,35,7,Yes,Yes,English; Spanish,2,5,4,3,4,4,2,4,3,4,5,4,No,,4,3.67
+PCP-0277,Dr. Harper Rogers,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,52,3,No,Yes,English; French,4,4,2,4,3,4,3,2,4,2,4,3,No,,3,3.25
+PCP-0278,Dr. Henry Bennett,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,51,22,Yes,Yes,English; German,1,4,1,3,4,2,5,1,3,4,3,2,No,,3,2.75
+PCP-0279,Dr. Wyatt Graham,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,38,11,Yes,No,English; Spanish,3,3,5,3,4,5,3,5,3,5,2,4,No,,4,3.75
+PCP-0280,Dr. Chloe Wallace,TriHealth,Blue Ash Primary Care,Cincinnati,Family Medicine,Female,44,14,Yes,Yes,English,4,3,4,4,1,2,4,4,5,4,5,4,No,,4,3.67
+PCP-0281,Dr. Liam Howard,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Female,37,7,Yes,Yes,English; Mandarin,3,2,4,4,1,3,5,4,3,3,3,3,No,,3,3.17
+PCP-0282,Dr. Casey Powell,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Female,39,2,Yes,Yes,English; Mandarin,3,2,4,3,5,5,3,4,3,5,3,4,No,,4,3.67
+PCP-0283,Dr. Mia Cooper,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Male,35,2,Yes,Yes,English; Spanish,4,3,2,4,4,3,4,3,4,3,5,3,No,,4,3.5
+PCP-0284,Dr. Logan Richardson,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Family Medicine,Male,48,1,No,Yes,English; French,3,2,2,4,3,5,1,3,3,1,2,3,No,,3,2.67
+PCP-0285,Dr. Drew Long,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Female,45,16,Yes,Yes,English; Urdu,4,3,4,4,1,3,5,4,4,3,4,4,Yes,Moderate,4,3.58
+PCP-0286,Dr. Taylor Parker,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,64,12,Yes,No,English,4,5,2,1,4,4,2,3,1,3,4,4,No,,3,3.08
+PCP-0287,Dr. Sophia Price,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,62,27,Yes,Yes,English; Spanish,3,3,1,3,4,5,5,1,5,4,4,3,No,,3,3.42
+PCP-0288,Dr. Henry Griffin,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Family Medicine,Female,34,5,Yes,Yes,English,3,3,2,3,3,4,4,3,2,5,5,4,No,,3,3.42
+PCP-0289,Dr. Samuel Rivera,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Family Medicine,Female,41,2,Yes,Yes,English; German,5,4,5,2,3,3,3,2,4,4,4,2,No,,3,3.42
+PCP-0290,Dr. Hannah Butler,TriHealth,Oakley Primary Care,Cincinnati,Family Medicine,Female,37,1,Yes,Yes,English; Urdu,4,4,3,4,3,3,5,3,3,5,4,2,No,,4,3.58
+PCP-0291,Dr. Avery Bailey,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Family Medicine,Female,40,6,Yes,Yes,English; French,2,1,4,3,2,5,4,3,4,4,2,3,No,,3,3.08
+PCP-0292,Dr. Liam Cooper,TriHealth,Montgomery Primary Care,Cincinnati,Family Medicine,Male,41,15,No,Yes,English,4,3,4,3,1,2,3,3,1,5,5,4,No,,3,3.17
+PCP-0293,Dr. Harper Gibson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Female,62,4,Yes,No,English,5,3,5,3,5,5,4,5,4,3,3,4,No,,4,4.08
+PCP-0294,Dr. Hannah Gibson,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,59,1,Yes,Yes,English,2,4,5,3,4,5,5,5,4,5,4,2,No,,4,4.0
+PCP-0295,Dr. Avery Rogers,Kettering Health,Kettering Health Englewood Office,Dayton,Internal Medicine,Female,45,5,Yes,Yes,English; Arabic,3,4,3,4,4,2,4,4,4,1,1,3,No,,3,3.08
+PCP-0296,Dr. Cameron Mitchell,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,49,4,Yes,No,English,5,3,4,3,3,5,4,2,3,1,4,4,Yes,Moderate,3,3.42
+PCP-0297,Dr. Logan Reynolds,Kettering Health,Kettering Health Englewood Office,Dayton,Internal Medicine,Female,56,23,No,Yes,English; French,2,3,3,5,5,1,4,3,3,4,5,5,No,,4,3.58
+PCP-0298,Dr. Amelia Peterson,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Internal Medicine,Male,38,4,Yes,No,English; Mandarin,4,3,4,3,4,3,4,3,3,5,2,4,No,,4,3.5
+PCP-0299,Dr. James Bell,TriHealth,Anderson Primary Care,Cincinnati,Family Medicine,Male,39,2,Yes,Yes,English; Spanish,3,1,1,2,5,3,5,4,3,4,4,4,No,,3,3.25
+PCP-0300,Dr. Isaac Bailey,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Female,40,13,Yes,No,English; American Sign Language,3,3,5,5,5,3,4,3,4,3,4,3,No,,4,3.75
+PCP-0301,Dr. Alex Butler,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,49,9,No,Yes,English; French,3,5,3,2,2,5,4,3,4,5,3,4,No,,4,3.58
+PCP-0302,Dr. Owen Brooks,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,30,1,No,No,English; Spanish,4,4,2,5,4,3,3,1,2,4,1,3,No,,3,3.0
+PCP-0303,Dr. Jamie Mitchell,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Female,31,1,Yes,Yes,English; American Sign Language,4,2,5,3,3,3,3,1,4,5,3,4,No,,3,3.33
+PCP-0304,Dr. Olivia Cooper,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,57,27,Yes,Yes,English,4,5,3,3,3,4,4,3,3,5,4,5,No,,4,3.83
+PCP-0305,Dr. Emma Graham,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,45,10,Yes,No,English; Spanish,4,3,4,4,2,4,4,2,4,4,5,1,No,,3,3.42
+PCP-0306,Dr. Lily Ross,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,64,2,No,Yes,English; Hindi,3,4,3,4,4,2,4,4,3,5,5,4,No,,4,3.75
+PCP-0307,Dr. Andrew Bryant,TriHealth,Good Samaritan Medical Office,Cincinnati,Family Medicine,Male,50,20,Yes,No,English; Urdu,4,3,5,4,4,5,3,4,3,3,3,5,No,,4,3.83
+PCP-0308,Dr. Lucas Cook,Kettering Health,Kettering Health Centerville Office,Dayton,Internal Medicine,Female,45,8,Yes,No,English; German,5,4,4,4,5,4,3,2,4,4,3,1,No,,4,3.58
+PCP-0309,Dr. Lily Patterson,Kettering Health,Kettering Health Beavercreek Office,Dayton,General Practice,Male,41,4,Yes,No,English,5,1,4,5,3,3,4,4,4,5,2,4,No,,4,3.67
+PCP-0310,Dr. Avery Rogers,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,64,20,Yes,Yes,English,4,5,2,4,4,3,2,5,2,3,3,5,No,,4,3.5
+PCP-0311,Dr. Casey Gibson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,51,23,Yes,No,English,4,4,3,4,4,5,5,1,4,2,4,3,No,,4,3.58
+PCP-0312,Dr. Elijah Diaz,TriHealth,Mason Primary Care Center,Cincinnati,Family Medicine,Female,34,6,Yes,Yes,English; Spanish,3,3,4,3,4,3,2,4,3,3,4,3,Yes,Moderate,3,3.25
+PCP-0313,Dr. Olivia Owens,Kettering Health,Kettering Health Beavercreek Office,Dayton,Family Medicine,Female,65,23,Yes,Yes,English; Mandarin,2,3,5,4,4,4,3,3,4,2,3,3,No,,3,3.33
+PCP-0314,Dr. Leah Peterson,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,55,28,No,No,English; Spanish,3,5,2,4,2,5,2,3,4,4,3,3,No,,3,3.33
+PCP-0315,Dr. Isaac Fisher,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,39,6,Yes,Yes,English; Spanish; French,3,3,3,4,3,3,4,5,4,2,2,5,No,,3,3.42
+PCP-0316,Dr. Lucas Washington,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Family Medicine,Male,30,3,Yes,Yes,English,3,2,4,4,4,3,1,5,3,4,4,4,No,,3,3.42
+PCP-0317,Dr. Isabella Sullivan,Kettering Health,Kettering Health Franklin Office,Dayton,Internal Medicine,Male,61,25,Yes,Yes,English; French,3,3,4,5,5,2,2,5,4,5,3,4,No,,4,3.75
+PCP-0318,Dr. Riley Jenkins,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Female,48,1,Yes,No,English; Spanish; French,4,4,3,1,4,3,3,5,3,5,3,4,No,,4,3.5
+PCP-0319,Dr. Emma Powell,Kettering Health,Kettering Health Miamisburg Office,Dayton,Family Medicine,Male,60,2,Yes,Yes,English,5,2,1,3,2,4,5,3,3,3,4,1,No,,3,3.0
+PCP-0320,Dr. Casey Parker,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Family Medicine,Female,64,17,Yes,Yes,English; French,4,4,4,3,4,2,3,5,4,1,3,3,No,,3,3.33
+PCP-0321,Dr. Logan Hughes,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,General Practice,Male,60,13,Yes,Yes,English; Spanish,3,3,2,3,4,4,4,2,5,5,4,5,No,,4,3.67
+PCP-0322,Dr. Charlotte Peterson,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,64,25,Yes,No,English,5,4,3,4,4,4,4,2,3,5,4,4,No,,4,3.83
+PCP-0323,Dr. Lucas Henderson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Male,36,2,Yes,No,English; French,3,3,5,4,4,3,4,3,4,3,3,4,No,,4,3.58
+PCP-0324,Dr. Gabriel Griffin,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Female,66,16,Yes,Yes,English; Spanish; French,5,2,5,3,3,1,3,4,2,4,5,2,No,,3,3.25
+PCP-0325,Dr. Emma Diaz,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,41,3,No,No,English,4,3,4,3,2,2,2,3,4,5,4,4,No,,3,3.33
+PCP-0326,Dr. Avery Woods,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Male,34,2,Yes,Yes,English; French,2,3,3,3,4,4,3,3,5,4,3,5,No,,4,3.5
+PCP-0327,Dr. Harper Coleman,Mercy Health,Mercy Health - Mason Office,Cincinnati,General Practice,Female,37,7,Yes,Yes,English; French,5,3,3,4,5,5,2,3,4,4,3,5,No,,4,3.83
+PCP-0328,Dr. Gabriel Woods,Kettering Health,Kettering Health Springboro Office,Dayton,Family Medicine,Female,54,21,Yes,Yes,English; Spanish,4,5,5,4,3,4,2,4,2,4,3,2,No,,4,3.5
+PCP-0329,Dr. Amelia Barnes,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Male,45,2,Yes,No,English; Hindi,2,1,4,4,4,2,2,1,2,5,3,3,No,,3,2.75
+PCP-0330,Dr. Emma Washington,Kettering Health,Kettering Health Huber Heights Office,Dayton,Family Medicine,Male,38,5,No,Yes,English; Spanish,2,3,4,4,3,2,3,3,3,5,4,4,No,,3,3.33
+PCP-0331,Dr. Andrew Henderson,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,61,34,No,No,English; Mandarin,3,3,4,4,4,2,4,3,5,4,4,2,No,,4,3.5
+PCP-0332,Dr. Natalie Perry,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,42,2,Yes,Yes,English; Spanish,4,2,3,2,4,3,3,5,3,4,3,1,No,,3,3.08
+PCP-0333,Dr. Charlotte Ford,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Internal Medicine,Male,45,12,Yes,Yes,English; Spanish,4,2,3,4,4,4,3,1,4,4,5,5,No,,4,3.58
+PCP-0334,Dr. Amelia Graham,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Female,54,2,Yes,Yes,English; Arabic,5,4,3,4,3,3,5,5,3,2,3,4,No,,4,3.67
+PCP-0335,Dr. Isaac Graham,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Family Medicine,Female,30,4,No,Yes,English; French,5,3,2,5,3,4,5,2,4,2,3,4,Yes,Moderate,4,3.5
+PCP-0336,Dr. Mason Jenkins,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Male,59,17,Yes,Yes,English,3,5,4,3,3,3,3,2,3,3,4,4,Yes,Moderate,3,3.33
+PCP-0337,Dr. Owen Bell,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Male,36,8,Yes,No,English; Spanish,4,1,3,4,4,1,4,4,4,2,4,4,No,,3,3.25
+PCP-0338,Dr. Owen Barnes,TriHealth,Finneytown Family Medicine,Cincinnati,Internal Medicine,Male,33,7,No,No,English; Mandarin,4,4,4,4,2,4,4,4,2,3,5,4,No,,4,3.67
+PCP-0339,Dr. Caleb Hughes,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Female,55,13,Yes,Yes,English; Mandarin,5,4,4,4,5,4,4,2,3,4,3,3,No,,4,3.75
+PCP-0340,Dr. Samuel Jenkins,Kettering Health,Kettering Health Englewood Office,Dayton,Family Medicine,Female,49,6,No,No,English; Spanish,3,3,3,3,5,4,3,2,4,3,5,4,No,,4,3.5
+PCP-0341,Dr. Nora Richardson,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,51,21,Yes,Yes,English; Spanish; French,4,3,4,3,5,4,3,3,3,4,3,4,No,,4,3.58
+PCP-0342,Dr. Evelyn Powell,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Internal Medicine,Female,67,38,No,Yes,English; Spanish; French,3,4,4,4,4,3,2,4,3,3,1,3,No,,3,3.17
+PCP-0343,Dr. Cameron Barnes,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,42,11,Yes,Yes,English; Spanish; French,1,5,3,4,1,4,3,5,5,3,5,5,No,,4,3.67
+PCP-0344,Dr. Andrew Brooks,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Female,33,1,Yes,Yes,English,5,5,3,4,2,2,5,3,4,4,5,5,No,,4,3.92
+PCP-0345,Dr. Nathan Henderson,TriHealth,Springdale Family Medicine,Cincinnati,Internal Medicine,Female,55,14,No,Yes,English; Mandarin,3,1,3,2,1,3,4,4,3,4,3,1,Yes,Moderate,3,2.67
+PCP-0346,Dr. Riley Mitchell,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,45,8,Yes,Yes,English; French,4,4,4,1,5,4,4,4,5,4,4,5,No,,4,4.0
+PCP-0347,Dr. Logan Carter,TriHealth,West Chester Primary Care,Cincinnati,Family Medicine,Male,57,29,Yes,Yes,English,4,3,4,3,3,4,5,5,3,4,3,5,Yes,Moderate,4,3.83
+PCP-0348,Dr. Caleb Rivera,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,43,1,Yes,Yes,English; Hindi,5,4,4,4,4,2,3,4,4,3,5,2,No,,4,3.67
+PCP-0349,Dr. Zoe Rivera,Kettering Health,Kettering Health Oakwood Office,Dayton,Internal Medicine,Female,33,6,Yes,No,English; Spanish,4,4,4,4,3,2,4,4,2,4,3,4,No,,4,3.5
+PCP-0350,Dr. Alex Ross,Mercy Health,Mercy Health - Loveland Office,Cincinnati,Internal Medicine,Male,30,3,Yes,Yes,English; Mandarin,5,2,1,4,4,4,5,4,5,4,4,3,No,,4,3.75
+PCP-0351,Dr. Benjamin Richardson,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Male,36,8,Yes,Yes,English; Urdu,2,4,3,5,4,4,3,2,1,3,2,4,No,,3,3.08
+PCP-0352,Dr. Casey Brooks,TriHealth,Clifton Primary Care,Cincinnati,General Practice,Female,60,22,Yes,Yes,English; American Sign Language,5,5,4,3,5,5,3,4,3,4,5,1,No,,4,3.92
+PCP-0353,Dr. Taylor Richardson,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,36,5,Yes,Yes,English,5,4,5,3,5,2,3,2,5,4,5,5,No,,4,4.0
+PCP-0354,Dr. Ethan Washington,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Internal Medicine,Female,37,2,No,No,English; Arabic,2,3,2,3,3,3,3,2,2,2,5,4,No,,3,2.83
+PCP-0355,Dr. Julian Hughes,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,35,6,No,Yes,English; Spanish,5,3,3,4,3,3,3,2,3,3,4,2,No,,3,3.17
+PCP-0356,Dr. Lily Wallace,Kettering Health,Kettering Health Xenia Office,Dayton,Family Medicine,Female,40,2,Yes,Yes,English; German,3,4,2,3,5,2,2,4,3,4,4,2,No,,3,3.17
+PCP-0357,Dr. Avery West,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Male,31,2,Yes,Yes,English,4,4,2,4,3,4,2,3,3,5,2,3,No,,3,3.25
+PCP-0358,Dr. Elijah Fisher,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,66,37,Yes,No,English; Mandarin,3,4,4,4,4,5,3,4,5,5,5,3,No,,4,4.08
+PCP-0359,Dr. Grace Barnes,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,54,5,No,Yes,English; German,3,4,4,4,4,5,3,5,3,3,3,4,No,,4,3.75
+PCP-0360,Dr. Cameron Butler,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,50,8,Yes,Yes,English; Spanish,2,3,5,2,4,4,4,4,3,4,3,4,No,,4,3.5
+PCP-0361,Dr. Avery Brooks,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Female,61,29,Yes,No,English; Spanish,2,4,3,3,3,3,5,3,5,5,4,2,No,,4,3.5
+PCP-0362,Dr. Isabella Butler,Kettering Health,Kettering Health Vandalia Office,Dayton,General Practice,Male,49,17,Yes,Yes,English; Spanish,3,4,3,2,4,5,4,2,4,3,3,5,No,,4,3.5
+PCP-0363,Dr. Harper Jenkins,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,60,24,Yes,Yes,English; Spanish,3,3,1,5,4,4,4,2,3,3,2,4,No,,3,3.17
+PCP-0364,Dr. Logan Ward,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,40,8,Yes,Yes,English; Arabic,5,1,3,3,3,5,3,3,4,2,4,3,No,,3,3.25
+PCP-0365,Dr. Natalie Morgan,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Internal Medicine,Female,51,4,Yes,Yes,English; Spanish,4,5,4,3,5,2,1,3,3,4,4,5,No,,4,3.58
+PCP-0366,Dr. Julian Bryant,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,33,5,No,No,English; Hindi,4,4,2,1,4,3,5,2,1,3,3,1,No,,3,2.75
+PCP-0367,Dr. Mia Cooper,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,54,22,Yes,No,English; French,4,2,4,3,2,3,4,3,4,2,4,3,No,,3,3.17
+PCP-0368,Dr. Daniel Jenkins,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Male,58,9,Yes,Yes,English; French,4,4,5,3,2,1,5,4,4,3,3,1,No,,3,3.25
+PCP-0369,Dr. Jamie Hamilton,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Internal Medicine,Female,48,22,Yes,Yes,English; Mandarin,5,4,5,3,4,4,3,5,5,5,4,3,No,,4,4.17
+PCP-0370,Dr. Wyatt Parker,TriHealth,Springdale Family Medicine,Cincinnati,Internal Medicine,Female,64,19,No,Yes,English,3,5,1,4,4,4,5,3,3,2,3,3,No,,3,3.33
+PCP-0371,Dr. James Hayes,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,48,22,Yes,No,English; French,3,5,5,3,3,5,2,2,2,4,2,5,No,,3,3.42
+PCP-0372,Dr. Benjamin Wallace,Mercy Health,Mercy Health - Springboro Office,Dayton,Internal Medicine,Male,44,18,Yes,Yes,English,3,4,3,3,4,4,4,4,5,4,4,2,No,,4,3.67
+PCP-0373,Dr. Owen Howard,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Male,46,7,Yes,Yes,English; German,1,3,4,3,3,5,5,5,3,4,3,3,No,,4,3.5
+PCP-0374,Dr. Lucas Mitchell,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,42,7,Yes,Yes,English,3,3,3,5,2,4,4,3,4,3,4,3,No,,3,3.42
+PCP-0375,Dr. Liam Alexander,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,40,10,No,Yes,English,2,2,4,5,3,4,4,5,5,4,4,5,No,,4,3.92
+PCP-0376,Dr. Olivia Henderson,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Female,49,16,No,Yes,English; Spanish,3,3,1,5,4,2,4,3,2,5,3,2,No,,3,3.08
+PCP-0377,Dr. Nathan Griffin,TriHealth,Springdale Family Medicine,Cincinnati,Internal Medicine,Female,64,35,Yes,Yes,English; Spanish,4,4,1,4,4,2,2,4,3,5,4,5,No,,4,3.5
+PCP-0378,Dr. Jamie Long,Mercy Health,Mercy Health - Englewood Office,Dayton,General Practice,Female,30,1,Yes,Yes,English; Mandarin,3,5,3,3,2,2,4,3,3,4,3,4,No,,3,3.25
+PCP-0379,Dr. Natalie Brooks,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,63,24,Yes,Yes,English; Spanish; French,3,5,5,3,3,3,4,3,3,2,3,4,No,,3,3.42
+PCP-0380,Dr. Abigail Woods,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,64,1,Yes,Yes,English; Spanish,5,3,3,4,5,3,3,3,5,2,5,4,No,,4,3.75
+PCP-0381,Dr. Zoe Reynolds,Kettering Health,Kettering Health Franklin Office,Dayton,Family Medicine,Female,34,3,Yes,Yes,English,4,1,3,3,2,4,5,4,4,2,3,2,No,,3,3.08
+PCP-0382,Dr. Owen Owens,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Male,56,13,Yes,Yes,English; Arabic,4,5,4,2,3,4,3,5,4,4,3,3,No,,4,3.67
+PCP-0383,Dr. Harper Hamilton,Mercy Health,Mercy Health - Springboro Office,Dayton,Family Medicine,Female,32,6,No,Yes,English; Mandarin,2,3,3,4,4,2,3,3,2,5,1,3,No,,3,2.92
+PCP-0384,Dr. Caleb Price,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Male,31,4,Yes,Yes,English; American Sign Language,2,5,4,3,4,4,5,3,5,5,5,4,No,,4,4.08
+PCP-0385,Dr. Zoe Brooks,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,53,1,Yes,Yes,English; French,4,3,4,4,4,3,4,5,2,5,4,5,No,,4,3.92
+PCP-0386,Dr. Emma Foster,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,52,7,Yes,Yes,English,3,3,5,3,5,4,4,3,4,3,1,3,No,,3,3.42
+PCP-0387,Dr. Noah Cook,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,65,30,Yes,Yes,English,1,5,5,3,4,3,4,4,5,3,4,3,No,,4,3.67
+PCP-0388,Dr. Nora Price,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,48,20,Yes,Yes,English; Arabic,5,1,4,4,4,2,5,3,4,3,3,4,No,,4,3.5
+PCP-0389,Dr. Mason Morgan,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Internal Medicine,Female,57,6,Yes,Yes,English; Arabic,3,2,2,3,4,5,2,3,2,1,4,4,No,,3,2.92
+PCP-0390,Dr. Drew Coleman,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Female,59,29,Yes,Yes,English; French,2,3,1,5,5,2,3,5,5,3,2,1,No,,3,3.08
+PCP-0391,Dr. Sophia Mitchell,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Female,34,2,No,No,English; French,4,3,1,4,1,4,3,1,4,3,5,4,No,,3,3.08
+PCP-0392,Dr. Mason Ross,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Family Medicine,Male,60,10,Yes,Yes,English; French,3,4,3,5,3,4,2,3,5,4,3,3,No,,4,3.5
+PCP-0393,Dr. Isabella Hamilton,TriHealth,Kenwood Primary Care,Cincinnati,Internal Medicine,Female,62,9,Yes,Yes,English; Spanish,4,5,2,3,3,5,2,3,4,2,4,3,No,,3,3.33
+PCP-0394,Dr. Taylor Graham,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Male,44,2,Yes,Yes,English; German,3,3,4,2,4,4,4,2,2,3,3,3,No,,3,3.08
+PCP-0395,Dr. Riley Henderson,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,47,9,Yes,Yes,English; Spanish,4,2,1,3,4,3,4,3,5,5,3,3,No,,3,3.33
+PCP-0396,Dr. Drew Washington,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,63,26,Yes,No,English; Spanish; French,3,3,4,5,4,5,3,2,4,3,4,3,No,,4,3.58
+PCP-0397,Dr. Jamie Hughes,TriHealth,Oakley Primary Care,Cincinnati,Internal Medicine,Female,43,5,Yes,Yes,English; Spanish,2,5,2,5,5,4,4,4,5,3,3,4,No,,4,3.83
+PCP-0398,Dr. Natalie Mitchell,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Family Medicine,Female,40,11,No,Yes,English; French,3,3,3,4,5,3,5,4,5,4,4,1,No,,4,3.67
+PCP-0399,Dr. Cameron Ward,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Female,46,6,Yes,Yes,English; Mandarin,4,1,5,5,3,3,4,3,5,2,2,5,No,,4,3.5
+PCP-0400,Dr. Wyatt Ross,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Female,60,11,Yes,Yes,English; American Sign Language,4,5,3,4,4,4,4,4,3,3,4,3,No,,4,3.75
+PCP-0401,Dr. Gabriel Powell,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,59,5,Yes,Yes,English; French,4,3,4,4,3,2,2,4,5,1,4,3,No,,3,3.25
+PCP-0402,Dr. Abigail Bennett,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Female,60,3,No,Yes,English; Arabic,3,5,3,3,1,2,3,1,4,3,4,2,No,,3,2.83
+PCP-0403,Dr. Lucas Cook,Kettering Health,Kettering Health Vandalia Office,Dayton,Family Medicine,Male,57,17,Yes,No,English; Hindi,3,4,5,2,5,4,4,4,2,2,4,3,No,,4,3.5
+PCP-0404,Dr. Abigail Powell,Mercy Health,Mercy Health - Englewood Office,Dayton,General Practice,Female,66,7,Yes,Yes,English,5,3,2,4,3,4,4,5,4,4,4,5,No,,4,3.92
+PCP-0405,Dr. Casey Flores,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Female,66,34,Yes,Yes,English; Spanish,3,1,3,3,4,4,4,1,4,3,4,4,No,,3,3.17
+PCP-0406,Dr. Grace Ramirez,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Male,57,19,Yes,Yes,English; Spanish,3,2,2,5,5,4,2,3,4,4,2,1,No,,3,3.08
+PCP-0407,Dr. James Woods,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Female,49,19,Yes,Yes,English; Arabic,4,3,3,1,4,5,5,4,4,2,4,3,No,,4,3.5
+PCP-0408,Dr. Cameron Price,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,55,26,Yes,Yes,English; Urdu,4,3,3,2,3,2,2,5,3,4,5,5,No,,3,3.42
+PCP-0409,Dr. Owen Henderson,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Female,34,5,Yes,Yes,English; German,4,4,3,3,3,4,4,3,2,4,2,4,No,,3,3.33
+PCP-0410,Dr. Julian Peterson,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,41,11,Yes,Yes,English; Hindi,4,4,4,5,4,4,4,3,1,3,3,4,No,,4,3.58
+PCP-0411,Dr. Nora Collins,Mercy Health,Mercy Health - Centerville Office,Dayton,Internal Medicine,Male,45,1,No,Yes,English; Spanish,5,3,2,5,2,3,4,4,2,2,2,4,No,,3,3.17
+PCP-0412,Dr. Emma Butler,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,35,9,Yes,No,English; Hindi,4,3,4,5,1,4,4,3,3,4,5,4,No,,4,3.67
+PCP-0413,Dr. Charlotte Coleman,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Male,41,7,Yes,Yes,English,4,4,3,4,3,3,4,4,3,5,1,3,No,,3,3.42
+PCP-0414,Dr. Nora Carter,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,58,25,Yes,Yes,English; Spanish,2,4,4,3,4,3,4,3,3,5,3,2,No,,3,3.33
+PCP-0415,Dr. Mia Richardson,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,44,8,No,Yes,English,4,5,3,2,3,4,2,4,5,3,3,3,No,,3,3.42
+PCP-0416,Dr. Emma Barnes,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Male,34,3,Yes,Yes,English; Mandarin,2,5,3,3,4,3,4,2,4,5,4,5,No,,4,3.67
+PCP-0417,Dr. Gabriel Fisher,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,46,7,Yes,No,English,2,3,4,4,3,3,2,3,2,4,3,2,No,,3,2.92
+PCP-0418,Dr. Amelia Perry,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Male,32,4,Yes,Yes,English; Urdu,4,4,5,4,3,4,4,2,4,5,3,3,No,,4,3.75
+PCP-0419,Dr. Jamie Woods,TriHealth,Bethesda North Medical Office,Cincinnati,Family Medicine,Male,63,28,Yes,Yes,English; Mandarin,2,2,3,4,2,5,4,4,5,2,3,4,No,,3,3.33
+PCP-0420,Dr. Mia Cooper,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Internal Medicine,Male,30,2,Yes,Yes,English; Spanish,5,4,3,5,2,5,5,2,4,1,3,4,No,,4,3.58
+PCP-0421,Dr. Lily Morgan,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Male,41,8,Yes,Yes,English; Spanish,4,5,4,4,4,5,1,5,2,4,3,2,No,,4,3.58
+PCP-0422,Dr. Avery Ramirez,Kettering Health,Kettering Health Centerville Office,Dayton,Family Medicine,Female,47,8,Yes,No,English; German,3,4,3,2,4,5,3,3,3,1,5,5,No,,3,3.42
+PCP-0423,Dr. Alex Woods,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Family Medicine,Male,63,35,Yes,Yes,English; American Sign Language,4,3,4,4,5,4,4,4,3,5,4,4,No,,4,4.0
+PCP-0424,Dr. Ethan Carter,TriHealth,Oakley Primary Care,Cincinnati,Family Medicine,Male,60,7,Yes,Yes,English; French,3,4,4,3,2,4,4,4,3,4,2,3,No,,3,3.33
+PCP-0425,Dr. Cameron Long,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Internal Medicine,Male,42,6,No,Yes,English; Spanish,2,3,3,3,2,3,4,4,3,5,2,4,No,,3,3.17
+PCP-0426,Dr. Isabella Murphy,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,40,11,No,Yes,English,2,2,4,4,5,4,5,1,2,1,3,4,No,,3,3.08
+PCP-0427,Dr. Madison Ramirez,TriHealth,Oakley Primary Care,Cincinnati,Internal Medicine,Male,55,9,No,Yes,English; French,4,1,5,5,3,2,2,2,2,4,3,3,No,,3,3.0
+PCP-0428,Dr. Jordan Gibson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Female,46,3,Yes,Yes,English; Spanish; French,5,4,5,2,3,4,2,1,4,4,3,4,No,,3,3.42
+PCP-0429,Dr. Caleb Morgan,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Family Medicine,Male,36,5,Yes,Yes,English,3,1,3,2,2,5,4,4,3,3,3,2,No,,3,2.92
+PCP-0430,Dr. Zoe Washington,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,32,6,Yes,No,English; Spanish; French,2,4,4,4,3,5,2,3,3,4,5,3,No,,4,3.5
+PCP-0431,Dr. Ethan Hughes,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,41,10,Yes,Yes,English; Arabic,5,5,3,3,3,5,3,4,3,4,3,4,No,,4,3.75
+PCP-0432,Dr. Ethan Richardson,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Family Medicine,Female,49,12,Yes,Yes,English; Hindi,5,4,5,2,4,2,3,4,3,4,5,2,No,,4,3.58
+PCP-0433,Dr. Emma Powell,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Male,60,20,Yes,Yes,English; Hindi,4,3,2,2,5,5,5,5,3,3,4,4,No,,4,3.75
+PCP-0434,Dr. Chloe Hamilton,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,40,12,Yes,Yes,English,3,3,4,4,2,3,4,4,3,4,1,3,No,,3,3.17
+PCP-0435,Dr. Harper Foster,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Male,47,10,Yes,Yes,English; American Sign Language,4,4,3,4,4,4,4,4,4,2,3,3,No,,4,3.58
+PCP-0436,Dr. Isaac Washington,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Family Medicine,Female,61,13,Yes,Yes,English,4,4,3,1,4,3,4,1,4,5,2,3,No,,3,3.17
+PCP-0437,Dr. Noah Brooks,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Male,30,4,Yes,Yes,English; Spanish,2,4,4,3,4,5,3,1,5,4,5,4,No,,4,3.67
+PCP-0438,Dr. Avery Foster,Kettering Health,Kettering Health Main Campus Office,Dayton,Internal Medicine,Female,47,13,Yes,Yes,English; Spanish,4,3,4,5,4,3,3,3,3,3,4,4,No,,4,3.58
+PCP-0439,Dr. Sophia Hughes,Kettering Health,Kettering Health Franklin Office,Dayton,Internal Medicine,Male,58,16,Yes,Yes,English,3,4,2,2,2,4,3,3,3,4,1,4,No,,3,2.92
+PCP-0440,Dr. Morgan Fisher,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Female,40,11,Yes,Yes,English; Arabic,4,4,5,1,2,5,3,4,4,4,5,5,No,,4,3.83
+PCP-0441,Dr. Julian Hughes,TriHealth,Springdale Family Medicine,Cincinnati,Family Medicine,Female,50,1,Yes,Yes,English,4,3,5,1,3,5,3,3,2,5,4,4,Yes,Moderate,4,3.5
+PCP-0442,Dr. Morgan Cook,Mercy Health,Mercy Health - Anderson Office,Cincinnati,General Practice,Male,45,6,Yes,Yes,English; Urdu,3,4,4,3,3,3,5,4,5,3,4,4,No,,4,3.75
+PCP-0443,Dr. Julian Long,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Male,36,3,Yes,Yes,English; Spanish,4,5,3,2,4,4,4,3,4,3,3,4,No,,4,3.58
+PCP-0444,Dr. Samuel Butler,TriHealth,Bethesda North Medical Office,Cincinnati,Family Medicine,Male,61,29,Yes,Yes,English,4,3,3,3,3,4,5,3,4,5,5,3,No,,4,3.75
+PCP-0445,Dr. Natalie Long,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Male,40,2,Yes,Yes,English; Spanish,5,3,3,2,4,2,3,3,4,5,3,5,No,,4,3.5
+PCP-0446,Dr. Chloe Wallace,Kettering Health,Kettering Health Oakwood Office,Dayton,Internal Medicine,Female,53,25,Yes,Yes,English; French,5,4,2,4,5,4,3,4,4,4,2,3,No,,4,3.67
+PCP-0447,Dr. Drew Ramirez,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Internal Medicine,Female,48,11,Yes,Yes,English,4,5,2,5,3,4,4,4,5,3,5,2,No,,4,3.83
+PCP-0448,Dr. Charlotte Parker,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Male,42,4,Yes,Yes,English; French,4,4,4,3,5,2,2,4,3,5,3,2,No,,3,3.42
+PCP-0449,Dr. Daniel Powell,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Female,30,2,Yes,No,English; Arabic,5,4,3,4,4,4,3,5,5,4,2,5,No,,4,4.0
+PCP-0450,Dr. Alex Owens,Kettering Health,Kettering Health Main Campus Office,Dayton,Family Medicine,Male,47,17,Yes,Yes,English,4,4,3,5,4,2,3,5,1,5,4,4,No,,4,3.67
+PCP-0451,Dr. Gabriel Butler,TriHealth,Clifton Primary Care,Cincinnati,Internal Medicine,Male,63,16,Yes,No,English; Hindi,3,3,5,3,4,3,2,1,4,5,3,3,No,,3,3.25
+PCP-0452,Dr. Ethan Murphy,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Male,40,13,Yes,Yes,English; French,3,4,3,5,4,4,2,5,3,2,4,4,No,,4,3.58
+PCP-0453,Dr. Andrew Jenkins,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Male,53,14,Yes,Yes,English; French,3,3,4,3,5,4,3,3,3,4,4,3,No,,4,3.5
+PCP-0454,Dr. Evelyn Peterson,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Male,58,26,Yes,Yes,English; French,4,5,3,5,3,2,3,3,3,1,5,5,Yes,Minor,4,3.5
+PCP-0455,Dr. Charlotte Howard,TriHealth,Oakley Primary Care,Cincinnati,Family Medicine,Female,65,33,Yes,No,English; Spanish,4,2,2,2,4,5,3,2,4,3,3,4,No,,3,3.17
+PCP-0456,Dr. Olivia Barnes,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,49,3,Yes,Yes,English; Mandarin,4,2,1,5,3,2,3,1,3,4,3,3,No,,3,2.83
+PCP-0457,Dr. Ethan Flores,Kettering Health,Kettering Health Oakwood Office,Dayton,Family Medicine,Male,36,10,Yes,Yes,English,4,4,5,5,1,4,3,5,4,5,4,3,No,,4,3.92
+PCP-0458,Dr. Casey Murphy,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Female,44,1,Yes,Yes,English,4,5,5,2,4,3,1,3,3,4,3,5,No,,4,3.5
+PCP-0459,Dr. Drew Rogers,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Family Medicine,Female,55,15,Yes,Yes,English; Spanish,1,3,3,3,2,3,4,3,3,3,5,5,No,,3,3.17
+PCP-0460,Dr. Zoe Collins,TriHealth,Bethesda North Medical Office,Cincinnati,Internal Medicine,Male,65,26,Yes,Yes,English,4,3,2,5,2,3,3,3,2,4,2,4,No,,3,3.08
+PCP-0461,Dr. Wyatt Powell,Mercy Health,Mercy Health - North Dayton Office,Dayton,Family Medicine,Male,65,34,Yes,Yes,English; German,2,2,5,3,5,4,2,5,3,5,2,5,No,,4,3.58
+PCP-0462,Dr. Casey Washington,Mercy Health,Mercy Health - Harrison Office,Cincinnati,General Practice,Female,52,20,Yes,Yes,English; Arabic,1,4,4,5,5,4,5,3,3,3,3,3,Yes,Minor,4,3.58
+PCP-0463,Dr. Casey Richardson,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Female,53,5,Yes,No,English,4,2,4,2,3,4,4,4,4,2,4,2,No,,3,3.25
+PCP-0464,Dr. Grace Griffin,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,49,15,Yes,Yes,English; French,3,3,1,3,5,5,3,1,2,3,5,2,No,,3,3.0
+PCP-0465,Dr. Julian Griffin,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,31,4,Yes,Yes,English,4,2,5,3,4,3,4,3,2,5,5,5,No,,4,3.75
+PCP-0466,Dr. Owen Long,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Male,34,7,Yes,Yes,English,4,4,2,3,3,4,3,2,4,4,3,2,No,,3,3.17
+PCP-0467,Dr. Isaac Carter,TriHealth,Anderson Primary Care,Cincinnati,Family Medicine,Female,50,16,No,Yes,English; Urdu,3,3,3,4,4,4,3,5,3,3,4,3,No,,4,3.5
+PCP-0468,Dr. Natalie Cooper,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Male,51,16,Yes,Yes,English; Spanish,2,5,3,4,1,4,3,2,4,3,3,2,No,,3,3.0
+PCP-0469,Dr. Lucas Henderson,Kettering Health,Kettering Health Franklin Office,Dayton,Internal Medicine,Male,31,5,No,Yes,English; Arabic,2,3,2,5,1,4,2,3,5,2,5,3,No,,3,3.08
+PCP-0470,Dr. Sophia Graham,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,44,14,Yes,Yes,English; Spanish,4,4,5,4,4,3,2,5,3,3,4,3,No,,4,3.67
+PCP-0471,Dr. Owen Patterson,TriHealth,Clifton Primary Care,Cincinnati,Family Medicine,Female,38,5,Yes,No,English; Spanish; French,5,4,4,5,1,3,3,3,4,5,3,3,No,,4,3.58
+PCP-0472,Dr. Benjamin Powell,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,64,8,Yes,No,English; Hindi,5,3,4,3,5,4,4,4,3,3,5,3,No,,4,3.83
+PCP-0473,Dr. Eleanor Patterson,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Family Medicine,Female,47,5,Yes,Yes,English; Urdu,4,5,4,4,4,5,3,2,3,4,3,4,No,,4,3.75
+PCP-0474,Dr. Mason Ramirez,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Female,31,3,Yes,Yes,English; French,3,4,3,4,4,3,3,4,4,3,5,4,No,,4,3.67
+PCP-0475,Dr. Wyatt Collins,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,General Practice,Female,40,4,Yes,Yes,English; German,5,3,3,5,4,4,3,3,2,3,1,1,No,,3,3.08
+PCP-0476,Dr. Lucas Owens,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Male,61,21,No,No,English,5,3,4,5,4,2,4,4,4,4,5,4,No,,4,4.0
+PCP-0477,Dr. Daniel Mitchell,TriHealth,Bethesda North Medical Office,Cincinnati,Internal Medicine,Female,63,7,Yes,No,English,3,4,2,5,2,3,4,4,3,3,5,3,No,,3,3.42
+PCP-0478,Dr. Harper Griffin,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Internal Medicine,Male,33,2,Yes,Yes,English; Spanish,5,2,4,5,3,3,2,4,4,4,3,3,No,,4,3.5
+PCP-0479,Dr. Drew Perry,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Female,59,29,Yes,Yes,English; German,1,3,4,5,4,3,5,4,5,4,3,2,No,,4,3.58
+PCP-0480,Dr. Isaac Owens,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,59,13,No,Yes,English; Spanish; French,4,2,3,4,4,4,2,3,4,5,4,5,No,,4,3.67
+PCP-0481,Dr. Noah Patterson,TriHealth,Norwood Primary Care,Cincinnati,Family Medicine,Female,53,3,Yes,Yes,English; Spanish,4,4,3,4,4,4,4,4,3,4,3,4,No,,4,3.75
+PCP-0482,Dr. Caleb Ramirez,Kettering Health,Kettering Health Beavercreek Office,Dayton,Family Medicine,Male,39,3,Yes,Yes,English; Hindi,3,2,3,4,3,3,4,3,5,5,4,3,No,,4,3.5
+PCP-0483,Dr. Mia Ward,TriHealth,Clifton Primary Care,Cincinnati,Internal Medicine,Male,30,3,Yes,Yes,English,4,1,3,3,5,1,4,4,4,2,5,4,No,,3,3.33
+PCP-0484,Dr. Morgan Ramirez,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,58,6,Yes,Yes,English; French,4,3,4,3,2,2,5,3,3,4,4,2,No,,3,3.25
+PCP-0485,Dr. Olivia Sullivan,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Male,39,1,Yes,No,English,4,2,1,2,5,2,1,3,5,3,3,1,No,,3,2.67
+PCP-0486,Dr. Mason Long,Mercy Health,Mercy Health - Loveland Office,Cincinnati,General Practice,Male,66,36,Yes,Yes,English,3,4,4,3,3,2,3,2,4,5,5,5,No,,4,3.58
+PCP-0487,Dr. Sophia Griffin,Kettering Health,Kettering Health Englewood Office,Dayton,Family Medicine,Male,34,5,Yes,Yes,English; Spanish,4,4,3,4,3,4,4,3,3,5,2,4,No,,4,3.58
+PCP-0488,Dr. Drew Griffin,TriHealth,Western Hills Primary Care,Cincinnati,Internal Medicine,Male,60,19,Yes,No,English; Urdu,5,4,4,3,3,5,4,4,2,1,5,3,No,,4,3.58
+PCP-0489,Dr. Jordan Butler,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,Internal Medicine,Female,61,32,No,No,English; Urdu,4,2,4,5,4,2,4,4,3,5,4,5,No,,4,3.83
+PCP-0490,Dr. Riley Bell,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Family Medicine,Female,56,14,Yes,Yes,English,4,2,3,3,5,4,4,3,3,4,3,3,No,,3,3.42
+PCP-0491,Dr. Gabriel Hughes,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Female,37,11,Yes,Yes,English,4,1,3,3,2,5,3,2,3,4,3,4,No,,3,3.08
+PCP-0492,Dr. Morgan Henderson,Kettering Health,Kettering Health Vandalia Office,Dayton,Family Medicine,Male,38,8,Yes,Yes,English; Hindi,1,1,3,4,5,2,4,5,3,5,2,5,No,,3,3.33
+PCP-0493,Dr. Casey Cooper,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Male,65,35,Yes,Yes,English; Spanish; French,4,5,4,3,5,3,3,4,4,5,3,4,No,,4,3.92
+PCP-0494,Dr. Liam West,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,64,11,Yes,Yes,English; Mandarin,4,2,3,3,3,5,4,4,5,3,4,3,No,,4,3.58
+PCP-0495,Dr. Taylor Gibson,TriHealth,Mt. Auburn Primary Care,Cincinnati,Internal Medicine,Female,45,12,Yes,No,English,5,3,5,3,3,4,3,4,3,4,3,2,No,,4,3.5
+PCP-0496,Dr. Casey Gibson,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Male,60,33,Yes,Yes,English; French,3,3,2,3,3,2,4,5,2,4,4,3,No,,3,3.17
+PCP-0497,Dr. Eleanor Brooks,Kettering Health,Kettering Health Englewood Office,Dayton,Family Medicine,Female,38,4,Yes,Yes,English; German,4,3,4,1,4,4,1,3,5,3,4,5,No,,3,3.42
+PCP-0498,Dr. Liam Gibson,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,63,20,Yes,Yes,English,4,4,4,5,3,3,3,5,4,2,5,4,No,,4,3.83
+PCP-0499,Dr. Casey West,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Family Medicine,Female,40,5,Yes,No,English; Spanish,2,4,3,5,3,5,4,2,5,4,3,3,No,,4,3.58
+PCP-0500,Dr. Morgan Hayes,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,34,5,Yes,Yes,English,5,3,3,2,3,4,3,3,2,3,5,3,No,,3,3.25
+PCP-0501,Dr. Isaac Hamilton,Mercy Health,Mercy Health - Mason Office,Cincinnati,Internal Medicine,Male,41,12,Yes,Yes,English; Spanish,5,4,2,5,3,4,5,2,2,4,3,3,No,,4,3.5
+PCP-0502,Dr. Andrew Butler,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Family Medicine,Male,66,9,Yes,No,English; Spanish,1,1,4,2,3,4,3,1,4,1,4,5,No,,3,2.75
+PCP-0503,Dr. Jordan Reynolds,Mercy Health,Mercy Health - North Dayton Office,Dayton,Internal Medicine,Male,46,12,Yes,Yes,English; Spanish; French,3,4,3,3,5,5,3,4,5,5,4,3,No,,4,3.92
+PCP-0504,Dr. Alex Murphy,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Female,40,5,Yes,Yes,English; Spanish,3,5,2,4,3,3,3,5,2,4,2,2,No,,3,3.17
+PCP-0505,Dr. Noah Ward,Mercy Health,Mercy Health - Eastgate Office,Cincinnati,Internal Medicine,Female,64,30,Yes,Yes,English; Urdu,3,4,3,3,2,3,5,5,3,4,5,1,No,,3,3.42
+PCP-0506,Dr. Jamie Bryant,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Internal Medicine,Female,66,22,Yes,Yes,English; Mandarin,4,5,2,2,5,4,1,3,3,4,4,5,No,,4,3.5
+PCP-0507,Dr. Liam Barnes,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Female,58,12,Yes,Yes,English; French,3,4,4,3,2,5,5,4,4,3,4,4,No,,4,3.75
+PCP-0508,Dr. Harper Long,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Female,38,10,No,Yes,English; Arabic,4,5,4,3,4,2,3,3,3,4,4,4,No,,4,3.58
+PCP-0509,Dr. Ethan Brooks,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,General Practice,Male,50,10,Yes,No,English; German,4,3,4,3,3,4,3,1,4,4,3,5,No,,3,3.42
+PCP-0510,Dr. Zoe Cook,Mercy Health,Mercy Health - Norwood Office,Cincinnati,General Practice,Male,55,28,Yes,Yes,English; Urdu,4,5,2,4,5,4,4,3,2,3,3,5,No,,4,3.67
+PCP-0511,Dr. Sophia Fisher,TriHealth,Good Samaritan Medical Office,Cincinnati,Internal Medicine,Male,45,14,Yes,Yes,English; Spanish,3,5,5,3,3,5,5,3,3,4,4,3,No,,4,3.83
+PCP-0512,Dr. Samuel Barnes,TriHealth,Liberty Township Primary Care,Cincinnati,Family Medicine,Female,53,27,Yes,Yes,English,4,2,1,3,3,3,4,3,3,3,5,3,No,,3,3.08
+PCP-0513,Dr. Leah Ramirez,Mercy Health,Mercy Health - North Dayton Office,Dayton,Internal Medicine,Male,35,3,Yes,Yes,English; Mandarin,3,4,5,3,4,4,4,2,4,2,4,4,No,,4,3.58
+PCP-0514,Dr. Natalie Cooper,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Female,54,12,Yes,Yes,English; American Sign Language,3,5,1,5,3,3,2,5,2,3,3,4,No,,3,3.25
+PCP-0515,Dr. Samuel Owens,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Internal Medicine,Female,32,1,Yes,Yes,English; Urdu,4,2,3,3,3,3,4,3,3,3,5,5,No,,3,3.42
+PCP-0516,Dr. Wyatt Reynolds,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Female,47,15,Yes,Yes,English; Arabic,4,3,2,3,3,4,4,5,5,3,4,3,No,,4,3.58
+PCP-0517,Dr. Samuel Rogers,Mercy Health,Mercy Health - Blue Ash Office,Cincinnati,Family Medicine,Female,49,20,Yes,Yes,English; French,2,4,1,3,3,4,4,3,4,3,3,4,No,,3,3.17
+PCP-0518,Dr. Grace Bryant,Mercy Health,Mercy Health - Englewood Office,Dayton,Internal Medicine,Male,48,10,Yes,Yes,English; French,4,5,3,4,4,5,2,4,4,3,3,3,No,,4,3.67
+PCP-0519,Dr. Amelia Cooper,TriHealth,Blue Ash Primary Care,Cincinnati,Internal Medicine,Female,31,3,Yes,Yes,English; Spanish,4,5,4,4,4,2,3,4,3,3,4,3,No,,4,3.58
+PCP-0520,Dr. Mia Barnes,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,41,15,Yes,Yes,English,3,3,2,5,5,4,2,4,4,4,2,4,No,,4,3.5
+PCP-0521,Dr. Lucas Bailey,TriHealth,Bethesda North Medical Office,Cincinnati,Internal Medicine,Female,51,3,No,Yes,English; Mandarin,5,4,4,3,4,1,4,2,3,3,4,2,No,,3,3.25
+PCP-0522,Dr. Grace Ford,Mercy Health,Mercy Health - North Dayton Office,Dayton,Family Medicine,Female,43,12,Yes,Yes,English; Spanish,4,4,2,2,2,5,4,3,2,4,5,5,No,,4,3.5
+PCP-0523,Dr. James Long,Kettering Health,Kettering Health Huber Heights Office,Dayton,Internal Medicine,Female,54,22,Yes,Yes,English; Spanish,4,2,2,1,3,2,3,3,5,4,5,4,No,,3,3.17
+PCP-0524,Dr. Amelia Cooper,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Internal Medicine,Male,32,1,No,Yes,English; Arabic,2,4,3,4,3,5,3,3,5,1,4,4,No,,3,3.42
+PCP-0525,Dr. Avery Wallace,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,55,15,Yes,Yes,English; Arabic,5,5,5,2,5,4,4,2,4,5,5,3,Yes,Minor,4,4.08
+PCP-0526,Dr. Leah Brooks,TriHealth,Springdale Family Medicine,Cincinnati,Internal Medicine,Female,36,9,Yes,Yes,English; Spanish,1,3,5,4,3,2,3,3,5,4,3,4,No,,3,3.33
+PCP-0527,Dr. Olivia Foster,TriHealth,Clifton Primary Care,Cincinnati,Internal Medicine,Male,37,2,Yes,Yes,English; Spanish; French,2,5,3,3,3,4,4,4,3,3,2,4,No,,3,3.33
+PCP-0528,Dr. Charlotte Sullivan,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Male,34,8,No,Yes,English; Arabic,1,4,5,5,3,3,2,4,5,3,3,5,No,,4,3.58
+PCP-0529,Dr. Logan Ramirez,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,54,13,Yes,Yes,English,5,3,4,3,2,5,5,4,1,5,3,3,Yes,Minor,4,3.58
+PCP-0530,Dr. Lily Owens,Mercy Health,Mercy Health - Norwood Office,Cincinnati,Internal Medicine,Male,57,7,Yes,Yes,English,4,2,4,4,3,3,3,2,4,5,1,1,No,,3,3.0
+PCP-0531,Dr. Lily Bennett,TriHealth,Mt. Auburn Primary Care,Cincinnati,Family Medicine,Male,39,11,Yes,No,English; Mandarin,4,4,3,3,4,3,1,4,4,4,4,4,No,,4,3.5
+PCP-0532,Dr. Grace Foster,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Internal Medicine,Female,60,28,Yes,Yes,English,3,3,2,2,4,5,5,4,3,2,4,4,Yes,Moderate,3,3.42
+PCP-0533,Dr. Henry Hamilton,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Female,51,22,Yes,Yes,English; American Sign Language,4,4,4,5,2,4,5,3,4,3,5,1,No,,4,3.67
+PCP-0534,Dr. Ethan Barnes,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Male,65,3,No,Yes,English; Spanish; French,4,2,4,2,3,4,5,3,2,4,4,5,No,,4,3.5
+PCP-0535,Dr. Evelyn Barnes,TriHealth,TriHealth Dayton-area Primary Care - Beavercreek,Dayton,Internal Medicine,Female,42,5,Yes,Yes,English,2,4,3,2,4,4,4,3,3,3,5,3,No,,3,3.33
+PCP-0536,Dr. Chloe Butler,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Family Medicine,Female,31,1,Yes,Yes,English,3,3,4,3,5,3,5,2,4,5,2,5,No,,4,3.67
+PCP-0537,Dr. Leah Mitchell,Kettering Health,Kettering Health Englewood Office,Dayton,Internal Medicine,Female,39,12,Yes,No,English; Spanish,3,5,4,3,3,3,2,2,2,3,4,2,No,,3,3.0
+PCP-0538,Dr. Alex Foster,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Family Medicine,Female,41,11,Yes,Yes,English,2,4,3,2,2,5,5,3,4,4,4,4,No,,4,3.5
+PCP-0539,Dr. Drew Murphy,Mercy Health,Mercy Health - North Dayton Office,Dayton,Family Medicine,Male,34,4,Yes,No,English; Urdu,4,3,1,3,5,4,5,5,2,4,4,5,No,,4,3.75
+PCP-0540,Dr. Zoe Sullivan,Kettering Health,Kettering Health Xenia Office,Dayton,Family Medicine,Male,32,5,Yes,Yes,English; Spanish,5,4,3,4,2,4,5,3,4,3,3,3,No,,4,3.58
+PCP-0541,Dr. Avery Bennett,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Internal Medicine,Male,38,2,No,Yes,English,4,5,5,2,5,4,3,2,3,5,4,4,No,,4,3.83
+PCP-0542,Dr. Benjamin Bailey,TriHealth,Blue Ash Primary Care,Cincinnati,Family Medicine,Female,56,23,No,Yes,English; Arabic,3,4,1,3,4,2,5,3,4,3,4,2,No,,3,3.17
+PCP-0543,Dr. Jamie Henderson,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Family Medicine,Male,41,12,Yes,No,English,1,5,3,4,5,3,3,4,5,5,4,4,No,,4,3.83
+PCP-0544,Dr. Gabriel Hughes,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,62,15,Yes,Yes,English,2,5,5,2,3,2,3,4,3,2,3,5,No,,3,3.25
+PCP-0545,Dr. Taylor Hayes,Mercy Health,Mercy Health - West Hospital Office,Cincinnati,Family Medicine,Male,33,6,Yes,Yes,English; Hindi,4,3,2,5,5,3,2,2,2,4,5,4,No,,3,3.42
+PCP-0546,Dr. Liam Powell,Kettering Health,Kettering Health Beavercreek Office,Dayton,Internal Medicine,Female,40,13,Yes,Yes,English; Mandarin,5,3,4,4,2,3,4,2,3,4,5,3,No,,4,3.5
+PCP-0547,Dr. Grace Bryant,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Internal Medicine,Male,44,4,Yes,Yes,English; Spanish,4,3,4,4,5,3,4,4,3,2,2,1,No,,3,3.25
+PCP-0548,Dr. Drew Mitchell,Mercy Health,Mercy Health - North Dayton Office,Dayton,Internal Medicine,Male,43,15,Yes,Yes,English; Arabic,5,3,3,4,3,4,2,5,5,5,3,4,Yes,Minor,4,3.83
+PCP-0549,Dr. Caleb Griffin,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Family Medicine,Male,37,8,Yes,Yes,English; Spanish,2,1,1,4,3,4,1,3,4,3,4,3,No,,3,2.75
+PCP-0550,Dr. Samuel Flores,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,44,3,Yes,Yes,English; American Sign Language,4,4,3,3,4,5,3,3,5,4,3,4,No,,4,3.75
+PCP-0551,Dr. Taylor Mitchell,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,General Practice,Female,57,19,Yes,No,English; Spanish; French,3,4,3,5,4,4,4,5,4,3,4,4,No,,4,3.92
+PCP-0552,Dr. Avery Woods,Kettering Health,Kettering Health Englewood Office,Dayton,Family Medicine,Female,32,4,Yes,Yes,English,4,3,3,3,5,3,5,4,4,4,2,3,No,,4,3.58
+PCP-0553,Dr. Lily Ford,Kettering Health,Kettering Health Beavercreek Office,Dayton,Family Medicine,Female,52,10,Yes,No,English; Spanish,2,4,3,4,3,2,3,5,4,3,4,2,No,,3,3.25
+PCP-0554,Dr. Caleb Reynolds,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Internal Medicine,Male,38,12,Yes,Yes,English; Mandarin,5,4,3,4,2,5,2,4,3,4,4,4,No,,4,3.67
+PCP-0555,Dr. Daniel Parker,Mercy Health,Mercy Health - Springboro Office,Dayton,Internal Medicine,Female,32,3,Yes,Yes,English,4,5,2,3,3,5,3,4,4,3,3,3,No,,4,3.5
+PCP-0556,Dr. Riley Jenkins,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Female,33,1,Yes,Yes,English,3,3,1,5,5,3,3,1,4,5,2,2,No,,3,3.08
+PCP-0557,Dr. Amelia Ross,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Internal Medicine,Female,45,18,Yes,Yes,English; Hindi,4,4,1,4,3,3,4,4,3,5,3,4,No,,4,3.5
+PCP-0558,Dr. Harper Washington,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Family Medicine,Female,53,12,Yes,Yes,English; French,4,5,5,2,5,5,4,3,4,5,3,5,No,,4,4.17
+PCP-0559,Dr. Madison Cooper,Mercy Health,Mercy Health - Huber Heights Office,Dayton,Family Medicine,Female,34,4,No,Yes,English,1,2,4,4,4,1,5,1,2,1,4,5,Yes,Minor,3,2.83
+PCP-0560,Dr. Ethan Powell,TriHealth,Montgomery Primary Care,Cincinnati,General Practice,Male,43,17,No,Yes,English; French,4,5,1,4,3,4,2,4,4,4,4,2,No,,3,3.42
+PCP-0561,Dr. Liam Barnes,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Male,42,3,Yes,No,English; Spanish,4,2,5,4,2,5,4,2,4,3,4,4,No,,4,3.58
+PCP-0562,Dr. Harper Gibson,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Male,65,29,Yes,Yes,English; Spanish,5,4,3,4,2,4,4,2,3,5,5,2,No,,4,3.58
+PCP-0563,Dr. Wyatt Price,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Male,59,11,Yes,Yes,English,2,3,5,2,4,2,4,3,4,3,4,3,No,,3,3.25
+PCP-0564,Dr. Ethan Price,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Female,66,9,Yes,Yes,English,4,5,2,5,4,2,3,2,4,4,2,4,No,,3,3.42
+PCP-0565,Dr. Casey Bennett,Mercy Health,Mercy Health - Clifton Office,Cincinnati,Internal Medicine,Male,64,20,Yes,Yes,English; German,4,5,4,5,4,3,5,4,3,4,5,5,No,,4,4.25
+PCP-0566,Dr. Lily Owens,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,General Practice,Male,51,21,Yes,Yes,English; Mandarin,3,3,4,4,3,4,4,3,2,3,5,3,Yes,Moderate,3,3.42
+PCP-0567,Dr. James Cook,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,37,8,No,Yes,English; Spanish,2,3,3,1,3,4,4,3,3,5,3,3,No,,3,3.08
+PCP-0568,Dr. Gabriel Fisher,TriHealth,Clifton Primary Care,Cincinnati,Family Medicine,Male,67,34,Yes,No,English,3,3,4,3,4,1,3,4,3,4,3,4,No,,3,3.25
+PCP-0569,Dr. Elijah Howard,Kettering Health,Kettering Health Franklin Office,Dayton,General Practice,Female,42,16,Yes,Yes,English; Spanish,2,5,3,5,3,4,3,5,2,2,4,2,No,,3,3.33
+PCP-0570,Dr. Benjamin Washington,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Family Medicine,Female,52,10,No,No,English; Spanish; French,3,5,5,3,5,4,3,4,4,5,3,4,No,,4,4.0
+PCP-0571,Dr. Noah Reynolds,TriHealth,TriHealth Dayton-area Primary Care - Kettering,Dayton,Family Medicine,Female,56,5,No,Yes,English; Spanish,2,2,1,5,4,4,4,3,2,3,3,4,No,,3,3.08
+PCP-0572,Dr. Drew Collins,Kettering Health,Kettering Health Liberty Township Office,Cincinnati,Family Medicine,Male,35,1,Yes,No,English; Spanish,4,2,1,2,3,5,4,4,3,3,2,5,No,,3,3.17
+PCP-0573,Dr. Evelyn Diaz,TriHealth,Mt. Auburn Primary Care,Cincinnati,Family Medicine,Male,32,3,No,Yes,English; Hindi,4,2,4,4,4,5,4,4,2,2,3,1,No,,3,3.25
+PCP-0574,Dr. Riley Alexander,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,48,14,Yes,No,English; Hindi,4,4,2,5,2,3,3,3,3,4,3,5,No,,3,3.42
+PCP-0575,Dr. Charlotte Sullivan,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Family Medicine,Female,57,28,Yes,Yes,English; Mandarin,2,2,2,4,2,5,4,4,4,2,3,3,No,,3,3.08
+PCP-0576,Dr. Harper Henderson,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Male,38,6,Yes,Yes,English; German,4,3,2,5,1,4,4,3,2,2,4,4,No,,3,3.17
+PCP-0577,Dr. Evelyn Cooper,Mercy Health,Mercy Health - Fairfield Office,Cincinnati,Internal Medicine,Male,41,13,Yes,Yes,English; American Sign Language,4,5,4,2,3,5,3,2,4,3,5,4,No,,4,3.67
+PCP-0578,Dr. Noah Sullivan,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Internal Medicine,Female,64,38,Yes,Yes,English; Spanish,2,5,3,3,3,2,4,2,3,3,4,4,No,,3,3.17
+PCP-0579,Dr. Evelyn Woods,TriHealth,Finneytown Family Medicine,Cincinnati,Internal Medicine,Female,42,4,Yes,No,English; German,2,3,3,2,4,4,3,3,2,4,2,5,No,,3,3.08
+PCP-0580,Dr. Isabella Bell,Mercy Health,Mercy Health - Springboro Office,Dayton,Family Medicine,Female,63,22,Yes,Yes,English; American Sign Language,4,3,4,5,4,2,3,5,4,4,5,5,No,,4,4.0
+PCP-0581,Dr. Alex Mitchell,TriHealth,Western Hills Primary Care,Cincinnati,Internal Medicine,Female,57,23,Yes,Yes,English; Mandarin,5,2,4,4,4,4,2,4,4,2,3,2,No,,3,3.33
+PCP-0582,Dr. Eleanor Ward,Kettering Health,Kettering Health Cincinnati Primary Care,Cincinnati,Internal Medicine,Male,60,8,No,Yes,English; Mandarin,3,1,3,4,4,4,5,3,2,5,2,5,No,,3,3.42
+PCP-0583,Dr. Natalie Gibson,Mercy Health,Mercy Health - Western Hills Office,Cincinnati,General Practice,Male,52,1,Yes,No,English; Spanish,5,4,5,2,3,4,3,5,2,4,4,4,No,,4,3.75
+PCP-0584,Dr. Nathan Coleman,Kettering Health,Kettering Health Mason-area Primary Care,Cincinnati,Internal Medicine,Female,34,2,No,Yes,English; Urdu,3,3,5,3,5,4,4,4,3,4,5,3,No,,4,3.83
+PCP-0585,Dr. Lucas Flores,TriHealth,TriHealth Dayton-area Primary Care - Centerville,Dayton,Internal Medicine,Male,62,31,Yes,Yes,English,5,3,2,3,5,3,5,5,3,2,4,3,No,,4,3.58
+PCP-0586,Dr. Taylor Brooks,TriHealth,Anderson Primary Care,Cincinnati,Internal Medicine,Male,50,4,Yes,Yes,English; Mandarin,4,3,4,4,3,3,3,3,4,4,3,4,No,,4,3.5
+PCP-0587,Dr. Emma Reynolds,TriHealth,Blue Ash Primary Care,Cincinnati,Internal Medicine,Female,59,20,Yes,No,English; Spanish,4,3,3,5,4,4,4,1,4,4,4,3,No,,4,3.58
+PCP-0588,Dr. Jamie Price,Kettering Health,Kettering Health Vandalia Office,Dayton,Family Medicine,Female,53,6,Yes,Yes,English; French,2,3,5,3,3,2,1,4,4,4,3,4,No,,3,3.17
+PCP-0589,Dr. Elijah Owens,Mercy Health,Mercy Health - Dayton Primary Care,Dayton,Internal Medicine,Female,40,2,Yes,Yes,English; Urdu,2,3,3,3,3,4,4,5,3,2,3,5,No,,3,3.33
+PCP-0590,Dr. Natalie Cooper,Mercy Health,Mercy Health - Englewood Office,Dayton,Family Medicine,Male,67,38,Yes,Yes,English; Arabic,4,4,1,4,1,4,5,5,4,3,5,4,Yes,Moderate,4,3.67
+PCP-0591,Dr. Hannah Wallace,TriHealth,Anderson Primary Care,Cincinnati,Family Medicine,Female,46,16,Yes,Yes,English; Mandarin,2,3,3,3,3,4,3,2,4,5,4,3,No,,3,3.25
+PCP-0592,Dr. Henry Collins,TriHealth,West Chester Primary Care,Cincinnati,Internal Medicine,Female,39,5,Yes,Yes,English; French,5,5,3,1,4,5,5,5,4,4,1,3,No,,4,3.75
+PCP-0593,Dr. Jamie Long,TriHealth,Oakley Primary Care,Cincinnati,General Practice,Female,64,22,No,Yes,English,3,4,4,4,3,4,2,3,4,4,5,3,No,,4,3.58
+PCP-0594,Dr. Evelyn West,Mercy Health,Mercy Health - Beavercreek Office,Dayton,Internal Medicine,Male,59,3,Yes,Yes,English,4,3,3,5,4,5,3,5,2,5,3,3,No,,4,3.75
+PCP-0595,Dr. Lucas Griffin,Mercy Health,Mercy Health - Springboro Office,Dayton,Internal Medicine,Female,61,35,Yes,Yes,English; Spanish,4,5,1,3,5,3,3,3,3,5,4,4,No,,4,3.58
+PCP-0596,Dr. Caleb Rogers,Mercy Health,Mercy Health - Centerville Office,Dayton,Family Medicine,Male,50,2,Yes,Yes,English; Mandarin,5,3,2,3,3,2,5,4,3,4,4,5,No,,4,3.58
+PCP-0597,Dr. Riley Bell,Mercy Health,Mercy Health - Harrison Office,Cincinnati,Internal Medicine,Female,56,12,Yes,Yes,English; French,5,4,4,4,4,2,2,4,3,1,4,1,No,,3,3.17
+PCP-0598,Dr. Liam Long,TriHealth,West Chester Primary Care,Cincinnati,Family Medicine,Male,32,4,Yes,Yes,English; Mandarin,4,4,5,4,2,4,5,5,3,3,5,3,No,,4,3.92
+PCP-0599,Dr. Leah Bell,Mercy Health,Mercy Health - Anderson Office,Cincinnati,Internal Medicine,Male,61,7,Yes,Yes,English; Hindi,4,3,1,3,3,4,5,3,4,2,4,2,No,,3,3.17
+PCP-0600,Dr. Nora Hayes,Mercy Health,Mercy Health - Kenwood Office,Cincinnati,Internal Medicine,Male,34,4,Yes,Yes,English; Arabic,5,4,4,5,4,5,4,5,4,2,4,2,Yes,Moderate,4,4.0
